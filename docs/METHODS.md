@@ -89,7 +89,9 @@ Patients are assigned to the article's groups (arms, subtypes, margins) in the p
 
 A patient can belong to several groups, each with its own percentages. Iterative proportional fitting reconciles them. The probability $p_{ik}$ that patient $i$ has category $k$ is corrected group by group, for 25 rounds:
 
-$$p_{ik} \leftarrow p_{ik}\,\frac{N_g\,\pi_{gk}}{\sum_{i \in g} p_{ik}}, \qquad \sum_k p_{ik} = 1$$
+```math
+p_{ik} \leftarrow p_{ik}\,\frac{N_g\,\pi_{gk}}{\sum_{i \in g} p_{ik}}, \qquad \sum_k p_{ik} = 1
+```
 
 where $N_g$ is the size of group $g$ and $\pi_{gk}$ the published percentage.
 
@@ -97,7 +99,9 @@ where $N_g$ is the size of group $g$ and $\pi_{gk}$ the published percentage.
 
 Values follow a normal distribution, or a log-normal one if the data are skewed:
 
-$$x_i = \mu_i + \sigma_i z_i \qquad \text{or} \qquad x_i = \exp(\mu_i + \sigma_i z_i)$$
+```math
+x_i = \mu_i + \sigma_i z_i \qquad \text{or} \qquad x_i = \exp(\mu_i + \sigma_i z_i)
+```
 
 The mean is adjusted over 12 rounds so that each group matches its own. The spread is the published standard deviation or, if missing, the interquartile range divided by 1.349 or the range divided by 4.5. If the article gives none of these, the relative spread of its other groups is used or, as a last resort, 35% of the mean. This is recorded in `assumptions`.
 
@@ -105,7 +109,9 @@ The mean is adjusted over 12 rounds so that each group matches its own. The spre
 
 A full Gaussian copula needs the correlation matrix. Only 50 of the 3,862 studies publish usable correlations, 146 in total, so a copula is not the general method here. For a pair with a published correlation $r$:
 
-$$z_b = r\,z_a + \sqrt{1-r^2}\;\varepsilon, \qquad \varepsilon \sim N(0,1)$$
+```math
+z_b = r\,z_a + \sqrt{1-r^2}\;\varepsilon, \qquad \varepsilon \sim N(0,1)
+```
 
 The values already generated for $b$ are reordered by $z_b$, as in the Iman–Conover method, so their distribution does not change. This is an approximation: $z_a$ is the standardized rank of $a$, not its exact normal transform.
 
@@ -113,11 +119,15 @@ The values already generated for $b$ are reordered by $z_b$, as in the Iman–Co
 
 Survival combines the group's curve with the patient's risk factors:
 
-$$S_i(t) = \exp\left[-H_g(t)\,\exp(\eta_i + \alpha_g)\right], \qquad \eta_i = \sum_j \log(\mathrm{HR}_j)\,x_{ij}$$
+```math
+S_i(t) = \exp\left[-H_g(t)\,\exp(\eta_i + \alpha_g)\right], \qquad \eta_i = \sum_j \log(\mathrm{HR}_j)\,x_{ij}
+```
 
 $H_g$ is the group's cumulative hazard, drawn through the published medians and rates, with a Weibull shape outside those points. Hazard ratios are the article's own, adjusted if available. $\alpha_g$ is set so that the group keeps its published survival. If curves and hazard ratios conflict, the curves take priority. Times are obtained by inverting the curve:
 
-$$T_i = H_g^{-1}\left(E_i\,\exp(-\eta_i - \alpha_g)\right), \qquad E_i \sim \mathrm{Exponential}(1)$$
+```math
+T_i = H_g^{-1}\left(E_i\,\exp(-\eta_i - \alpha_g)\right), \qquad E_i \sim \mathrm{Exponential}(1)
+```
 
 A follow-up time is then simulated from the article's median. If it ends before $T_i$, the patient is recorded as alive at last contact.
 
