@@ -1,0 +1,293 @@
+variable,definicion,bloque
+id_paciente,Código pseudonimizado,Demografía y antecedentes
+centro,Centro de atención o publicación,Demografía y antecedentes
+edad_diagnostico,Años al diagnóstico,Demografía y antecedentes
+sexo,Sexo registrado,Demografía y antecedentes
+fecha_nacimiento,Fecha si autorizada,Demografía y antecedentes
+pais_nacimiento,País de nacimiento,Demografía y antecedentes
+area_residencia,Área sanitaria sin dirección,Demografía y antecedentes
+peso_kg,Peso basal en kg,Demografía y antecedentes
+talla_cm,Altura en cm,Demografía y antecedentes
+imc,Peso/talla al cuadrado,Demografía y antecedentes
+ecog_basal,Estado funcional 0–4,Demografía y antecedentes
+indice_charlson,Comorbilidad ponderada,Demografía y antecedentes
+diabetes,Diagnóstico previo,Demografía y antecedentes
+hta,Hipertensión previa,Demografía y antecedentes
+cardiopatia,Enfermedad cardíaca previa,Demografía y antecedentes
+enfermedad_renal,Insuficiencia renal previa,Demografía y antecedentes
+inmunosupresion,Estado o terapia inmunosupresora,Demografía y antecedentes
+neoplasia_previa,Otro cáncer previo,Demografía y antecedentes
+tipo_neoplasia_previa,Histología del cáncer previo,Demografía y antecedentes
+rt_previa,Radioterapia antes del sarcoma,Demografía y antecedentes
+sindrome_hereditario,Predisposición constitucional,Demografía y antecedentes
+antecedentes_familiares,Cáncer y parentesco,Demografía y antecedentes
+fragilidad,Escala y puntuación,Demografía y antecedentes
+tabaquismo,"Nunca, previo o activo",Exposiciones y hábitos
+paquetes_ano,Exposición acumulada,Exposiciones y hábitos
+consumo_alcohol,Gramos semanales,Exposiciones y hábitos
+profesion,Ocupación principal,Exposiciones y hábitos
+anos_profesion,Duración laboral,Exposiciones y hábitos
+exposicion_pesticidas,Contacto documentado,Exposiciones y hábitos
+exposicion_herbicidas,Tipo y duración,Exposiciones y hábitos
+exposicion_disolventes,Contacto laboral,Exposiciones y hábitos
+exposicion_industrial,Sector y duración,Exposiciones y hábitos
+exposicion_radiaciones,Radiación previa ocupacional o médica,Exposiciones y hábitos
+linfedema_cronico,Linfedema previo,Exposiciones y hábitos
+quemaduras_previas,Localización y fecha,Exposiciones y hábitos
+actividad_fisica,Horas semanales prediagnóstico,Exposiciones y hábitos
+perimetro_abdominal,Centímetros,Exposiciones y hábitos
+indice_cintura_cadera,Cociente de perímetros,Exposiciones y hábitos
+peso_prediagnostico,Peso habitual previo,Exposiciones y hábitos
+fuente_exposicion,Historia o cuestionario,Exposiciones y hábitos
+id_tumor,Código del primario,Diagnóstico y tumor
+fecha_inicio_sintomas,Inicio de síntomas,Diagnóstico y tumor
+fecha_primera_consulta,Primer contacto sanitario,Diagnóstico y tumor
+fecha_biopsia,Obtención de muestra,Diagnóstico y tumor
+fecha_diagnostico,Confirmación histológica,Diagnóstico y tumor
+fecha_derivacion,Llegada a unidad experta,Diagnóstico y tumor
+fecha_comite,Primera discusión multidisciplinar,Diagnóstico y tumor
+sintoma_debut,Manifestación inicial,Diagnóstico y tumor
+histologia_inicial,Diagnóstico original,Diagnóstico y tumor
+histologia_definitiva,Diagnóstico final,Diagnóstico y tumor
+codigo_icdo3,Código morfológico,Diagnóstico y tumor
+clasificacion_who,Edición utilizada,Diagnóstico y tumor
+revision_experta_ap,Revisión por especialista,Diagnóstico y tumor
+cambio_diagnostico,Reclasificación documentada,Diagnóstico y tumor
+localizacion_principal,Región anatómica,Diagnóstico y tumor
+localizacion_especifica,Órgano o segmento,Diagnóstico y tumor
+lateralidad,"Derecha, izquierda o central",Diagnóstico y tumor
+profundidad,Respecto a fascia,Diagnóstico y tumor
+tamano_radiologico_cm,Diámetro máximo basal,Diagnóstico y tumor
+tamano_patologico_cm,Diámetro máximo en pieza,Diagnóstico y tumor
+multifocalidad,Varios focos primarios,Diagnóstico y tumor
+grado_fnclcc,G1–G3 o no aplicable,Diagnóstico y tumor
+diferenciacion,Puntuación FNCLCC,Diagnóstico y tumor
+indice_mitotico,Mitosis por superficie,Diagnóstico y tumor
+necrosis_basal_pct,Necrosis antes de terapia,Diagnóstico y tumor
+ki67_pct,Proliferación,Diagnóstico y tumor
+invasion_vascular,Infiltración vascular,Diagnóstico y tumor
+invasion_perineural,Infiltración perineural,Diagnóstico y tumor
+t_clinico,Categoría cT,Diagnóstico y tumor
+n_clinico,Categoría cN,Diagnóstico y tumor
+m_clinico,Categoría cM,Diagnóstico y tumor
+tnm_patologico,Estadio patológico,Diagnóstico y tumor
+estadio_ajcc,Estadio y edición,Diagnóstico y tumor
+extension_diagnostico,"Localizada, avanzada o metastásica",Diagnóstico y tumor
+resecabilidad_inicial,Posibilidad de resección,Diagnóstico y tumor
+sarcoma_radioinducido,Criterios de asociación a RT,Diagnóstico y tumor
+latencia_postrt,Intervalo desde RT previa,Diagnóstico y tumor
+sarculator_os,Predicción y horizonte,Diagnóstico y tumor
+sarculator_dm,Predicción de metástasis,Diagnóstico y tumor
+id_procedimiento,Código por intervención,Cirugía y radioterapia
+fecha_cirugia,Fecha de intervención,Cirugía y radioterapia
+indicacion,"Primario, recaída o metástasis",Cirugía y radioterapia
+centro_cirugia,Centro quirúrgico,Cirugía y radioterapia
+cirugia_planificada,Plan oncológico previo,Cirugía y radioterapia
+whoops_surgery,Resección no planificada,Cirugía y radioterapia
+tipo_cirugia,Procedimiento,Cirugía y radioterapia
+intencion_cirugia,Curativa o paliativa,Cirugía y radioterapia
+margenes,R0/R1/R2,Cirugía y radioterapia
+margen_minimo_mm,Distancia mínima,Cirugía y radioterapia
+rotura_tumoral,Derrame o rotura,Cirugía y radioterapia
+resecabilidad_completa,Ausencia de residuo macroscópico,Cirugía y radioterapia
+necrosis_postratamiento,Necrosis tras neoadyuvancia,Cirugía y radioterapia
+tumor_viable_pct,Viabilidad residual,Cirugía y radioterapia
+complicaciones_cirugia,Eventos posoperatorios,Cirugía y radioterapia
+clavien_dindo,Grado de complicación,Cirugía y radioterapia
+reintervencion,Nueva cirugía,Cirugía y radioterapia
+fecha_inicio_rt,Inicio de irradiación,Cirugía y radioterapia
+fecha_fin_rt,Fin de irradiación,Cirugía y radioterapia
+indicacion_rt,Contexto,Cirugía y radioterapia
+dosis_total_gy,Dosis por curso,Cirugía y radioterapia
+numero_fracciones,Fracciones por curso,Cirugía y radioterapia
+tecnica_rt,Modalidad,Cirugía y radioterapia
+localizacion_rt,Región irradiada,Cirugía y radioterapia
+otras_terapias_locales,Ablación u otras,Cirugía y radioterapia
+id_muestra,Código por muestra,Genómica
+fecha_muestra,Fecha de obtención,Genómica
+localizacion_muestra,Origen del tejido,Genómica
+tipo_muestra,Tejido o líquido,Genómica
+ngs_realizado,Secuenciación efectuada,Genómica
+fecha_ngs,Fecha de informe,Genómica
+plataforma_ngs,Panel utilizado,Genómica
+tipo_secuenciacion,DNA/RNA,Genómica
+celularidad_tumoral,Porcentaje de tumor,Genómica
+resultado_ngs,Validez del análisis,Genómica
+gen,Gen alterado,Genómica
+variante,Descripción molecular,Genómica
+tipo_alteracion,"Fusión, SNV, indel, CNV",Genómica
+vaf_pct,Frecuencia alélica,Genómica
+numero_copias,Copias estimadas,Genómica
+partner_fusion,Gen asociado,Genómica
+significado_clinico,Clasificación de variante,Genómica
+origen_variante,Somático o germinal confirmado,Genómica
+tmb,Mutaciones/Mb,Genómica
+msi,Estabilidad microsatelital,Genómica
+mmr,Expresión de proteínas,Genómica
+hrd,Puntuación y método,Genómica
+loh_pct,Pérdida de heterocigosidad,Genómica
+pdl1,Método y puntuación,Genómica
+complejidad_genomica,Clasificación predefinida,Genómica
+alteracion_accionable,Diana potencial,Genómica
+escat,Nivel de evidencia,Genómica
+comite_molecular,Discusión documentada,Genómica
+tratamiento_matched,Terapia dirigida recibida,Genómica
+motivo_no_matched,Barrera de acceso,Genómica
+mecanismo_resistencia,Alteración adquirida,Genómica
+cambio_diagnostico_ngs,Reclasificación por NGS,Genómica
+estudio_germinal,Confirmación constitucional,Genómica
+ctdna,Resultado y fecha,Genómica
+id_evento,Código por progresión,Evolución y metástasis
+fecha_evento,Fecha o intervalo relativo,Evolución y metástasis
+tipo_evento,Recaída o progresión,Evolución y metástasis
+confirmacion_evento,Método,Evolución y metástasis
+metastasis_sincronicas,Presentes al diagnóstico,Evolución y metástasis
+metastasis_metacronicas,Posteriores al diagnóstico,Evolución y metástasis
+metastasis_pulmonares,Afectación pulmonar,Evolución y metástasis
+metastasis_hepaticas,Afectación hepática,Evolución y metástasis
+metastasis_oseas,Afectación ósea,Evolución y metástasis
+metastasis_snc,Afectación cerebral o medular,Evolución y metástasis
+metastasis_ganglionares,Afectación ganglionar,Evolución y metástasis
+metastasis_peritoneales,Implantes peritoneales,Evolución y metástasis
+metastasis_partes_blandas,Músculo o subcutáneo,Evolución y metástasis
+otras_metastasis,Otros sitios,Evolución y metástasis
+numero_organos,Órganos afectados por evento,Evolución y metástasis
+numero_lesiones,Recuento por evento,Evolución y metástasis
+carga_tumoral,Suma de diámetros,Evolución y metástasis
+oligometastasis,Enfermedad limitada,Evolución y metástasis
+oligoprogresion,Progresión limitada,Evolución y metástasis
+patron_progresion,Nuevas lesiones o crecimiento,Evolución y metástasis
+tratamiento_local_metastasis,Modalidad local,Evolución y metástasis
+continuacion_mismo_sistemico,Tras manejo local,Evolución y metástasis
+id_tratamiento,Código por episodio,Tratamiento sistémico
+numero_linea,Orden en enfermedad avanzada,Tratamiento sistémico
+contexto_tratamiento,Situación clínica,Tratamiento sistémico
+intencion,Objetivo terapéutico,Tratamiento sistémico
+esquema,Régimen principal,Tratamiento sistémico
+farmacos,Principios activos,Tratamiento sistémico
+clase_terapeutica,Clase farmacológica,Tratamiento sistémico
+fecha_inicio,Primera dosis,Tratamiento sistémico
+fecha_fin,Última dosis,Tratamiento sistémico
+ecog_inicio,Estado funcional por línea,Tratamiento sistémico
+peso_inicio,Peso por línea,Tratamiento sistémico
+dosis_inicial,Dosis y unidad,Tratamiento sistémico
+dosis_estandar_pct,Porcentaje de estándar,Tratamiento sistémico
+dosis_acumulada,Dosis total por fármaco,Tratamiento sistémico
+intensidad_dosis_relativa,Administrada/planificada,Tratamiento sistémico
+ciclos_planificados,Número previsto,Tratamiento sistémico
+ciclos_administrados,Número recibido,Tratamiento sistémico
+reduccion_dosis,Reducción documentada,Tratamiento sistémico
+motivo_reduccion,Causa,Tratamiento sistémico
+retrasos,Demora entre dosis,Tratamiento sistémico
+interrupciones,Suspensión temporal,Tratamiento sistémico
+tratamiento_activo,Al cierre del caso,Tratamiento sistémico
+motivo_fin,Causa de finalización,Tratamiento sistémico
+ensayo_clinico,Participación por episodio,Tratamiento sistémico
+nct_ensayo,Identificador,Tratamiento sistémico
+fase_ensayo,Fase del ensayo,Tratamiento sistémico
+off_label,Uso fuera de indicación,Tratamiento sistémico
+acceso_expandido,Programa especial,Tratamiento sistémico
+seleccion_molecular,Elección por diana,Tratamiento sistémico
+seleccion_histologica,Elección por histología,Tratamiento sistémico
+rechallenge,Reintroducción,Tratamiento sistémico
+fecha_siguiente_linea,Inicio posterior,Tratamiento sistémico
+cuidados_paliativos_exclusivos,Soporte exclusivo,Tratamiento sistémico
+motivo_no_tratamiento,Motivo de soporte exclusivo,Tratamiento sistémico
+id_evaluacion,Código de evaluación,Respuesta
+fecha_imagen_basal,Fecha de referencia,Respuesta
+fecha_evaluacion,Fecha de reevaluación,Respuesta
+tecnica_imagen,Modalidad,Respuesta
+enfermedad_medible,Según criterio formal,Respuesta
+criterio_respuesta,RECIST u otro,Respuesta
+suma_diametros_basal,Suma en mm,Respuesta
+suma_diametros_actual,Suma en mm,Respuesta
+variacion_pct,Cambio respecto a basal,Respuesta
+respuesta_evaluacion,RC/RP/EE/PE,Respuesta
+mejor_respuesta_bor,Mejor respuesta comunicada,Respuesta
+fecha_primera_respuesta,Fecha o intervalo,Respuesta
+respuesta_confirmada,Confirmación formal,Respuesta
+fecha_progresion,Primera progresión,Respuesta
+tipo_progresion,Radiológica o clínica,Respuesta
+nuevas_lesiones,Lesiones nuevas,Respuesta
+progresion_snc,Progresión cerebral,Respuesta
+respuesta_sintomatica,Mejoría clínica,Respuesta
+revision_radiologica,Evaluador,Respuesta
+id_toxicidad,Código por evento,Toxicidad
+fecha_inicio_toxicidad,Inicio del evento,Toxicidad
+fecha_resolucion,Resolución,Toxicidad
+tipo_toxicidad,Término CTCAE,Toxicidad
+grado_ctcae,Grado 1–5,Toxicidad
+version_ctcae,Edición,Toxicidad
+relacion_tratamiento,Atribución causal,Toxicidad
+evento_grave_sae,Gravedad regulatoria,Toxicidad
+hospitalizacion,Ingreso por evento,Toxicidad
+reduccion_por_toxicidad,Reducción atribuida,Toxicidad
+suspension_por_toxicidad,Suspensión definitiva,Toxicidad
+tratamiento_toxicidad,Medidas de manejo,Toxicidad
+toxicidad_persistente,Secuela,Toxicidad
+fallecimiento_relacionado,Muerte atribuida al tratamiento,Toxicidad
+hemoglobina,g/dL,Analítica y nutrición
+neutrofilos,Recuento absoluto 10⁹/L,Analítica y nutrición
+linfocitos,Recuento absoluto 10⁹/L,Analítica y nutrición
+monocitos,Recuento absoluto 10⁹/L,Analítica y nutrición
+plaquetas,Recuento absoluto 10⁹/L,Analítica y nutrición
+albumina,g/dL,Analítica y nutrición
+ldh,U/L y límite normal,Analítica y nutrición
+pcr,mg/L,Analítica y nutrición
+creatinina,mg/dL,Analítica y nutrición
+filtrado_glomerular,"mL/min/1,73 m²",Analítica y nutrición
+bilirrubina,mg/dL,Analítica y nutrición
+ast,U/L,Analítica y nutrición
+alt,U/L,Analítica y nutrición
+fosfatasa_alcalina,U/L,Analítica y nutrición
+nlr,Neutrófilos/linfocitos,Analítica y nutrición
+plr,Plaquetas/linfocitos,Analítica y nutrición
+lmr,Linfocitos/monocitos,Analítica y nutrición
+sii,Plaquetas × NLR,Analítica y nutrición
+pni,10 × albúmina + 5 × linfocitos,Analítica y nutrición
+mgps,Índice basado en PCR y albúmina,Analítica y nutrición
+fevi,Porcentaje de eyección,Analítica y nutrición
+perdida_peso_pct,Cambio involuntario en periodo definido,Analítica y nutrición
+sarcopenia,Masa muscular reducida según criterio,Analítica y nutrición
+indice_muscular_l3,Área muscular/talla²,Analítica y nutrición
+fecha_ultimo_contacto,Último contacto clínico,Seguimiento y endpoints
+fecha_ultimo_vivo,Última confirmación vital,Seguimiento y endpoints
+fecha_ultima_imagen,Última imagen,Seguimiento y endpoints
+estado_vital,Vivo o fallecido,Seguimiento y endpoints
+estado_enfermedad,Activa o sin evidencia,Seguimiento y endpoints
+fecha_fallecimiento,Fecha de muerte,Seguimiento y endpoints
+causa_fallecimiento,Causa documentada,Seguimiento y endpoints
+perdida_seguimiento,Pérdida documentada,Seguimiento y endpoints
+fecha_primera_recaida_local,Primera recaída local,Seguimiento y endpoints
+fecha_primera_metastasis,Primera metástasis,Seguimiento y endpoints
+fecha_reseccion_definitiva,Resección de referencia,Seguimiento y endpoints
+os_diagnostico,Diagnóstico a muerte/censura,Seguimiento y endpoints
+os_metastasica,Metástasis a muerte/censura,Seguimiento y endpoints
+pfs_linea,Inicio a primera progresión o muerte,Seguimiento y endpoints
+dfs,Resección libre de enfermedad a recaída/muerte,Seguimiento y endpoints
+dmfs,Resección a metástasis/muerte,Seguimiento y endpoints
+lrfs,Resección a recaída local/muerte,Seguimiento y endpoints
+dss,Supervivencia específica,Seguimiento y endpoints
+dor,Respuesta a progresión/muerte,Seguimiento y endpoints
+ttf,Inicio a fracaso definido,Seguimiento y endpoints
+ttnt,Inicio a siguiente línea,Seguimiento y endpoints
+pfs_ratio,PFS nueva/PFS previa,Seguimiento y endpoints
+evento_os,"1 muerte, 0 censura",Seguimiento y endpoints
+evento_pfs,"1 progresión/muerte, 0 censura",Seguimiento y endpoints
+fecha_censura,Fecha válida por endpoint,Seguimiento y endpoints
+control_clinico_publicado,Duración con terapia y manejo local; no PFS,Seguimiento y endpoints
+id_publicacion,Código del artículo,Procedencia bibliográfica
+pmid,Identificador PubMed,Procedencia bibliográfica
+doi,Identificador digital,Procedencia bibliográfica
+autor,Primer autor,Procedencia bibliográfica
+ano_publicacion,Año,Procedencia bibliográfica
+pais,País del centro,Procedencia bibliográfica
+diseno_estudio,Tipo de publicación,Procedencia bibliográfica
+n_estudio,Número incluido,Procedencia bibliográfica
+id_caso_publicado,Número en artículo,Procedencia bibliográfica
+nivel_dato,Individual o agregado,Procedencia bibliográfica
+periodo_reclutamiento,Periodo de inclusión,Procedencia bibliográfica
+criterios_inclusion,Selección de casos,Procedencia bibliográfica
+posible_duplicidad,Comprobar publicaciones previas,Procedencia bibliográfica
+fuente_variable,Ubicación en fuente,Procedencia bibliográfica
+calidad_metodologica,Riesgo de sesgo,Procedencia bibliográfica

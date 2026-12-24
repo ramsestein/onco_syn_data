@@ -1,0 +1,520 @@
+{
+ "grupos": {
+  "mixto": {
+   "filas": 98801,
+   "articulos": 1205,
+   "hombres": 53,
+   "os": 33,
+   "edad": [
+    29,
+    48,
+    63
+   ]
+  },
+  "spb": {
+   "filas": 80823,
+   "articulos": 2052,
+   "hombres": 54,
+   "os": 47,
+   "edad": [
+    42,
+    55,
+    67
+   ]
+  },
+  "oseo": {
+   "filas": 51230,
+   "articulos": 853,
+   "hombres": 58,
+   "os": 40,
+   "edad": [
+    14,
+    23,
+    42
+   ]
+  },
+  "otro": {
+   "filas": 51204,
+   "articulos": 3746,
+   "hombres": 51,
+   "os": 43,
+   "edad": [
+    38,
+    53,
+    66
+   ]
+  },
+  "kaposi": {
+   "filas": 17156,
+   "articulos": 394,
+   "hombres": 71,
+   "os": 24,
+   "edad": [
+    31,
+    40,
+    55
+   ]
+  },
+  "uterino": {
+   "filas": 16724,
+   "articulos": 497,
+   "hombres": 0,
+   "os": 50,
+   "edad": [
+    43,
+    53,
+    63
+   ]
+  },
+  "ewing": {
+   "filas": 14914,
+   "articulos": 561,
+   "hombres": 58,
+   "os": 49,
+   "edad": [
+    12,
+    18,
+    27
+   ]
+  },
+  "rabdomiosarcoma": {
+   "filas": 12585,
+   "articulos": 452,
+   "hombres": 60,
+   "os": 61,
+   "edad": [
+    4,
+    8,
+    16
+   ]
+  },
+  "gist": {
+   "filas": 3656,
+   "articulos": 79,
+   "hombres": 57,
+   "os": 31,
+   "edad": [
+    50,
+    60,
+    70
+   ]
+  },
+  "mamario": {
+   "filas": 3402,
+   "articulos": 224,
+   "hombres": 2,
+   "os": 27,
+   "edad": [
+    41,
+    50,
+    62
+   ]
+  }
+ },
+ "variables_por_fila": [
+  4.0,
+  8.0,
+  12.0
+ ],
+ "llenado": {
+  "histologia_definitiva": 82.8,
+  "sexo": 70.7,
+  "localizacion_principal": 45.9,
+  "edad_diagnostico": 38.8,
+  "edad_otro_momento": 30.2,
+  "grupo_edad": 30.0,
+  "recibe_radioterapia": 21.4,
+  "recibe_quimioterapia": 21.1,
+  "tamano_cm": 17.8,
+  "grado_otro": 16.9,
+  "raza": 16.6,
+  "recibe_cirugia": 16.4,
+  "margenes": 15.4,
+  "tipo_cirugia": 14.0,
+  "estadio_otro": 12.2,
+  "metastasis_sincronicas": 11.6,
+  "estado_vital": 10.5,
+  "grado_fnclcc": 9.6,
+  "extension_diagnostico": 8.7,
+  "localizacion_especifica": 8.4,
+  "recaida_local": 7.7,
+  "profundidad": 7.6,
+  "sintoma_debut": 7.6,
+  "metastasis_distancia": 6.7,
+  "ecog_basal": 6.5,
+  "esquema": 6.5,
+  "ano_diagnostico": 6.3,
+  "estadio_t": 6.1,
+  "ihq": 6.1,
+  "imc": 5.7,
+  "hallazgo_imagen": 5.5,
+  "recaida": 5.5,
+  "estadio_ajcc": 5.4,
+  "metastasis_pulmonares": 5.2,
+  "estadio_n": 5.0,
+  "lateralidad": 4.8,
+  "duracion_sintomas": 4.6,
+  "ciclos_administrados": 4.5,
+  "contexto_quimioterapia": 4.3,
+  "complicaciones_cirugia": 4.3,
+  "respuesta_evaluacion": 4.2,
+  "tipo_toxicidad": 4.1,
+  "estado_civil": 4.1,
+  "tamano_radiologico_cm": 3.9,
+  "antecedentes_medicos": 3.6
+ },
+ "paises": [
+  [
+   "no_consta",
+   78626
+  ],
+  [
+   "Estados Unidos",
+   38322
+  ],
+  [
+   "",
+   37166
+  ],
+  [
+   "China",
+   31115
+  ],
+  [
+   "Alemania",
+   10589
+  ],
+  [
+   "United States",
+   8002
+  ],
+  [
+   "Francia",
+   7866
+  ],
+  [
+   "Japón",
+   7437
+  ],
+  [
+   "Italia",
+   5800
+  ],
+  [
+   "Japan",
+   4075
+  ],
+  [
+   "Netherlands",
+   3800
+  ],
+  [
+   "India",
+   3463
+  ]
+ ],
+ "bloques": {
+  "Demografía y antecedentes": [
+   23,
+   20,
+   0
+  ],
+  "Exposiciones y hábitos": [
+   17,
+   7,
+   0
+  ],
+  "Diagnóstico y tumor": [
+   39,
+   29,
+   0
+  ],
+  "Cirugía y radioterapia": [
+   25,
+   21,
+   0
+  ],
+  "Genómica": [
+   34,
+   24,
+   0
+  ],
+  "Evolución y metástasis": [
+   22,
+   17,
+   0
+  ],
+  "Tratamiento sistémico": [
+   34,
+   28,
+   0
+  ],
+  "Respuesta": [
+   19,
+   7,
+   0
+  ],
+  "Toxicidad": [
+   14,
+   10,
+   0
+  ],
+  "Analítica y nutrición": [
+   24,
+   18,
+   0
+  ],
+  "Seguimiento y endpoints": [
+   26,
+   9,
+   0
+  ],
+  "Procedencia bibliográfica": [
+   15,
+   0,
+   0
+  ]
+ },
+ "nuevas": [
+  [
+   "sintoma",
+   1609
+  ],
+  [
+   "hallazgo_quirurgico",
+   1249
+  ],
+  [
+   "estancia_hospitalaria",
+   815
+  ],
+  [
+   "diagnostico_presuntivo",
+   802
+  ],
+  [
+   "leucocitos",
+   717
+  ],
+  [
+   "sintoma_seguimiento",
+   657
+  ],
+  [
+   "procedimiento_diagnostico",
+   564
+  ],
+  [
+   "hallazgo_endoscopico",
+   524
+  ],
+  [
+   "transfusion",
+   431
+  ],
+  [
+   "perdida_sanguinea",
+   430
+  ],
+  [
+   "tratamiento_soporte",
+   413
+  ],
+  [
+   "rechazo_tratamiento",
+   412
+  ],
+  [
+   "tratamiento_previo",
+   397
+  ],
+  [
+   "complicacion",
+   392
+  ],
+  [
+   "cea",
+   371
+  ],
+  [
+   "tratamiento_adyuvante",
+   347
+  ],
+  [
+   "afp",
+   342
+  ],
+  [
+   "perdida_peso",
+   335
+  ],
+  [
+   "sintoma_ausente",
+   328
+  ],
+  [
+   "antecedentes_obstetricos",
+   321
+  ],
+  [
+   "ca125",
+   316
+  ],
+  [
+   "duracion_cirugia",
+   307
+  ],
+  [
+   "motivo_no_recibir",
+   306
+  ],
+  [
+   "ca19_9",
+   305
+  ],
+  [
+   "comite_multidisciplinar",
+   302
+  ],
+  [
+   "duracion_seguimiento",
+   283
+  ],
+  [
+   "medicacion_habitual",
+   276
+  ],
+  [
+   "abordaje_quirurgico",
+   253
+  ],
+  [
+   "peso_tumor",
+   245
+  ],
+  [
+   "tiempo_hasta_recaida",
+   230
+  ],
+  [
+   "tratamiento_antibiotico",
+   226
+  ],
+  [
+   "anemia",
+   219
+  ],
+  [
+   "presion_arterial",
+   219
+  ],
+  [
+   "frecuencia_cardiaca",
+   216
+  ],
+  [
+   "drenaje",
+   214
+  ],
+  [
+   "crecimiento_tumoral",
+   207
+  ],
+  [
+   "hallazgo_ecg",
+   195
+  ],
+  [
+   "cd4",
+   189
+  ],
+  [
+   "pais_origen",
+   181
+  ],
+  [
+   "d_dimero",
+   180
+  ],
+  [
+   "dosis_por_fraccion_gy",
+   174
+  ],
+  [
+   "soporte_respiratorio",
+   172
+  ],
+  [
+   "traumatismo_previo",
+   170
+  ],
+  [
+   "rehabilitacion",
+   160
+  ],
+  [
+   "estudio_molecular",
+   160
+  ],
+  [
+   "lineas_previas",
+   158
+  ],
+  [
+   "hematocrito",
+   157
+  ],
+  [
+   "invasion_local",
+   152
+  ],
+  [
+   "suvmax",
+   144
+  ],
+  [
+   "necrosis_sin_precisar",
+   138
+  ],
+  [
+   "vsg",
+   138
+  ],
+  [
+   "tolerancia_tratamiento",
+   135
+  ],
+  [
+   "eritrocitos",
+   134
+  ],
+  [
+   "temperatura",
+   134
+  ],
+  [
+   "derivacion",
+   132
+  ],
+  [
+   "anestesia",
+   132
+  ],
+  [
+   "inr",
+   131
+  ],
+  [
+   "intervalo_entre_ciclos",
+   130
+  ],
+  [
+   "glucosa",
+   128
+  ],
+  [
+   "tiempo_protrombina",
+   125
+  ]
+ ]
+}

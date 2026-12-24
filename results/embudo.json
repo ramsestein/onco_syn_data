@@ -1,0 +1,54 @@
+{
+ "casos": {
+  "descargados": 15475,
+  "elegible_comercial": 6285,
+  "elegible_no_comercial": 2074,
+  "etica_dudosa": 235,
+  "licencia_desconocida": 41,
+  "licencia_sin_derivados": 2167,
+  "retractado": 5,
+  "sin_etica": 4668
+ },
+ "estudios": {
+  "descargados": 8697,
+  "elegible_comercial": 4154,
+  "elegible_no_comercial": 958,
+  "etica_dudosa": 255,
+  "licencia_desconocida": 61,
+  "licencia_sin_derivados": 1128,
+  "retractado": 27,
+  "sin_etica": 2114
+ },
+ "sin_cruce": {
+  "descargados": 0
+ },
+ "TOTAL": {
+  "descargados": 24172,
+  "elegible_comercial": 10439,
+  "elegible_no_comercial": 3032,
+  "etica_dudosa": 490,
+  "licencia_desconocida": 102,
+  "licencia_sin_derivados": 3295,
+  "retractado": 32,
+  "sin_etica": 6782
+ },
+ "elegibles": {
+  "sin_cuerpo": 1,
+  "sin_tablas": 5420,
+  "licencia_discrepa": 0,
+  "etica": {
+   "seccion": 8092,
+   "frase": 5379
+  },
+  "fuente_registro": {
+   "NCDB": 29,
+   "SEER": 224,
+   "SEER+NCDB": 2
+  },
+  "decada": {
+   "2000": 215,
+   "2010": 3181,
+   "2020": 10075
+  }
+ }
+}

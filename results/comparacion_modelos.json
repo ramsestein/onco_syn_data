@@ -1,0 +1,598 @@
+{
+ "a": "claude-opus-5-6",
+ "b": "claude-haiku-5-5",
+ "version": "v2",
+ "total": {
+  "emparejados": 885,
+  "misma_variable": 649,
+  "mismo_grupo": 747,
+  "solo_a": 476,
+  "solo_b": 102,
+  "datos_a": 2292,
+  "avisos_a": 103,
+  "datos_b": 1351,
+  "avisos_b": 131
+ },
+ "articulos": [
+  {
+   "pmcid": "PMC13678898",
+   "diseno": "estudios",
+   "aplicable": [
+    true,
+    true
+   ],
+   "tumor": [
+    "mixto",
+    "mixto"
+   ],
+   "datos": [
+    240,
+    92
+   ],
+   "avisos": [
+    41,
+    6
+   ],
+   "numericos": [
+    233,
+    83
+   ],
+   "emparejados": 83,
+   "misma_variable": 36,
+   "mismo_grupo": 52,
+   "solo_a": 150,
+   "solo_b": 0
+  },
+  {
+   "pmcid": "PMC9745822",
+   "diseno": "estudios",
+   "aplicable": [
+    true,
+    true
+   ],
+   "tumor": [
+    "oseo",
+    "oseo"
+   ],
+   "datos": [
+    222,
+    219
+   ],
+   "avisos": [
+    1,
+    14
+   ],
+   "numericos": [
+    221,
+    215
+   ],
+   "emparejados": 211,
+   "misma_variable": 183,
+   "mismo_grupo": 152,
+   "solo_a": 10,
+   "solo_b": 4
+  },
+  {
+   "pmcid": "PMC4518869",
+   "diseno": "estudios",
+   "aplicable": [
+    true,
+    true
+   ],
+   "tumor": [
+    "mamario",
+    "mamario"
+   ],
+   "datos": [
+    143,
+    40
+   ],
+   "avisos": [
+    29,
+    31
+   ],
+   "numericos": [
+    67,
+    40
+   ],
+   "emparejados": 20,
+   "misma_variable": 6,
+   "mismo_grupo": 8,
+   "solo_a": 47,
+   "solo_b": 20
+  },
+  {
+   "pmcid": "PMC11347196",
+   "diseno": "estudios",
+   "aplicable": [
+    true,
+    true
+   ],
+   "tumor": [
+    "uterino",
+    "uterino"
+   ],
+   "datos": [
+    90,
+    25
+   ],
+   "avisos": [
+    1,
+    3
+   ],
+   "numericos": [
+    80,
+    25
+   ],
+   "emparejados": 17,
+   "misma_variable": 14,
+   "mismo_grupo": 16,
+   "solo_a": 63,
+   "solo_b": 8
+  },
+  {
+   "pmcid": "PMC7766999",
+   "diseno": "estudios",
+   "aplicable": [
+    true,
+    true
+   ],
+   "tumor": [
+    "rabdomiosarcoma",
+    "rabdomiosarcoma"
+   ],
+   "datos": [
+    117,
+    105
+   ],
+   "avisos": [
+    6,
+    6
+   ],
+   "numericos": [
+    108,
+    101
+   ],
+   "emparejados": 90,
+   "misma_variable": 71,
+   "mismo_grupo": 86,
+   "solo_a": 18,
+   "solo_b": 11
+  },
+  {
+   "pmcid": "PMC3266214",
+   "diseno": "estudios",
+   "aplicable": [
+    true,
+    true
+   ],
+   "tumor": [
+    "kaposi",
+    "kaposi"
+   ],
+   "datos": [
+    68,
+    52
+   ],
+   "avisos": [
+    0,
+    9
+   ],
+   "numericos": [
+    63,
+    52
+   ],
+   "emparejados": 42,
+   "misma_variable": 17,
+   "mismo_grupo": 40,
+   "solo_a": 21,
+   "solo_b": 10
+  },
+  {
+   "pmcid": "PMC8983195",
+   "diseno": "estudios",
+   "aplicable": [
+    true,
+    true
+   ],
+   "tumor": [
+    "ewing",
+    "ewing"
+   ],
+   "datos": [
+    205,
+    187
+   ],
+   "avisos": [
+    0,
+    54
+   ],
+   "numericos": [
+    204,
+    186
+   ],
+   "emparejados": 160,
+   "misma_variable": 136,
+   "mismo_grupo": 134,
+   "solo_a": 44,
+   "solo_b": 26
+  },
+  {
+   "pmcid": "PMC7003348",
+   "diseno": "estudios",
+   "aplicable": [
+    true,
+    true
+   ],
+   "tumor": [
+    "gist",
+    "gist"
+   ],
+   "datos": [
+    59,
+    27
+   ],
+   "avisos": [
+    0,
+    0
+   ],
+   "numericos": [
+    47,
+    27
+   ],
+   "emparejados": 27,
+   "misma_variable": 21,
+   "mismo_grupo": 27,
+   "solo_a": 20,
+   "solo_b": 0
+  },
+  {
+   "pmcid": "PMC3510175",
+   "diseno": "estudios",
+   "aplicable": [
+    true,
+    true
+   ],
+   "tumor": [
+    "mixto",
+    "spb"
+   ],
+   "datos": [
+    60,
+    0
+   ],
+   "avisos": [
+    21,
+    0
+   ],
+   "numericos": [
+    33,
+    0
+   ],
+   "emparejados": 0,
+   "misma_variable": 0,
+   "mismo_grupo": 0,
+   "solo_a": 33,
+   "solo_b": 0
+  },
+  {
+   "pmcid": "PMC8881260",
+   "diseno": "estudios",
+   "aplicable": [
+    true,
+    true
+   ],
+   "tumor": [
+    "spb",
+    "spb"
+   ],
+   "datos": [
+    87,
+    92
+   ],
+   "avisos": [
+    1,
+    1
+   ],
+   "numericos": [
+    87,
+    90
+   ],
+   "emparejados": 76,
+   "misma_variable": 54,
+   "mismo_grupo": 76,
+   "solo_a": 11,
+   "solo_b": 14
+  },
+  {
+   "pmcid": "PMC6438008",
+   "diseno": "estudios",
+   "aplicable": [
+    true,
+    true
+   ],
+   "tumor": [
+    "spb",
+    "spb"
+   ],
+   "datos": [
+    77,
+    76
+   ],
+   "avisos": [
+    0,
+    0
+   ],
+   "numericos": [
+    50,
+    52
+   ],
+   "emparejados": 47,
+   "misma_variable": 43,
+   "mismo_grupo": 47,
+   "solo_a": 3,
+   "solo_b": 5
+  },
+  {
+   "pmcid": "PMC3975708",
+   "diseno": "estudios",
+   "aplicable": [
+    true,
+    true
+   ],
+   "tumor": [
+    "oseo",
+    "mixto"
+   ],
+   "datos": [
+    65,
+    44
+   ],
+   "avisos": [
+    2,
+    4
+   ],
+   "numericos": [
+    56,
+    42
+   ],
+   "emparejados": 41,
+   "misma_variable": 26,
+   "mismo_grupo": 40,
+   "solo_a": 15,
+   "solo_b": 1
+  },
+  {
+   "pmcid": "PMC12381681",
+   "diseno": "casos",
+   "aplicable": [
+    true,
+    true
+   ],
+   "tumor": [
+    "spb",
+    "otro"
+   ],
+   "datos": [
+    50,
+    26
+   ],
+   "avisos": [
+    0,
+    1
+   ],
+   "numericos": [
+    7,
+    4
+   ],
+   "emparejados": 4,
+   "misma_variable": 2,
+   "mismo_grupo": 4,
+   "solo_a": 3,
+   "solo_b": 0
+  },
+  {
+   "pmcid": "PMC5470259",
+   "diseno": "casos",
+   "aplicable": [
+    true,
+    true
+   ],
+   "tumor": [
+    "oseo",
+    "oseo"
+   ],
+   "datos": [
+    57,
+    29
+   ],
+   "avisos": [
+    0,
+    1
+   ],
+   "numericos": [
+    11,
+    6
+   ],
+   "emparejados": 5,
+   "misma_variable": 2,
+   "mismo_grupo": 5,
+   "solo_a": 6,
+   "solo_b": 1
+  },
+  {
+   "pmcid": "PMC3420247",
+   "diseno": "casos",
+   "aplicable": [
+    true,
+    false
+   ],
+   "tumor": [
+    "mamario",
+    "mamario"
+   ],
+   "datos": [
+    54,
+    0
+   ],
+   "avisos": [
+    0,
+    0
+   ],
+   "numericos": [
+    9,
+    0
+   ],
+   "emparejados": 0,
+   "misma_variable": 0,
+   "mismo_grupo": 0,
+   "solo_a": 9,
+   "solo_b": 0
+  },
+  {
+   "pmcid": "PMC9803412",
+   "diseno": "casos",
+   "aplicable": [
+    true,
+    true
+   ],
+   "tumor": [
+    "uterino",
+    "uterino"
+   ],
+   "datos": [
+    89,
+    50
+   ],
+   "avisos": [
+    0,
+    0
+   ],
+   "numericos": [
+    13,
+    12
+   ],
+   "emparejados": 11,
+   "misma_variable": 4,
+   "mismo_grupo": 11,
+   "solo_a": 2,
+   "solo_b": 1
+  },
+  {
+   "pmcid": "PMC5038840",
+   "diseno": "casos",
+   "aplicable": [
+    true,
+    true
+   ],
+   "tumor": [
+    "rabdomiosarcoma",
+    "rabdomiosarcoma"
+   ],
+   "datos": [
+    33,
+    20
+   ],
+   "avisos": [
+    0,
+    0
+   ],
+   "numericos": [
+    8,
+    7
+   ],
+   "emparejados": 7,
+   "misma_variable": 4,
+   "mismo_grupo": 7,
+   "solo_a": 1,
+   "solo_b": 0
+  },
+  {
+   "pmcid": "PMC3735554",
+   "diseno": "casos",
+   "aplicable": [
+    true,
+    true
+   ],
+   "tumor": [
+    "kaposi",
+    "kaposi"
+   ],
+   "datos": [
+    363,
+    155
+   ],
+   "avisos": [
+    0,
+    0
+   ],
+   "numericos": [
+    17,
+    16
+   ],
+   "emparejados": 16,
+   "misma_variable": 13,
+   "mismo_grupo": 16,
+   "solo_a": 1,
+   "solo_b": 0
+  },
+  {
+   "pmcid": "PMC12675885",
+   "diseno": "casos",
+   "aplicable": [
+    true,
+    true
+   ],
+   "tumor": [
+    "ewing",
+    "ewing"
+   ],
+   "datos": [
+    180,
+    88
+   ],
+   "avisos": [
+    1,
+    1
+   ],
+   "numericos": [
+    40,
+    23
+   ],
+   "emparejados": 23,
+   "misma_variable": 13,
+   "mismo_grupo": 21,
+   "solo_a": 17,
+   "solo_b": 0
+  },
+  {
+   "pmcid": "PMC5536401",
+   "diseno": "casos",
+   "aplicable": [
+    true,
+    true
+   ],
+   "tumor": [
+    "gist",
+    "gist"
+   ],
+   "datos": [
+    33,
+    24
+   ],
+   "avisos": [
+    0,
+    0
+   ],
+   "numericos": [
+    7,
+    6
+   ],
+   "emparejados": 5,
+   "misma_variable": 4,
+   "mismo_grupo": 5,
+   "solo_a": 2,
+   "solo_b": 1
+  }
+ ]
+}

@@ -1,0 +1,476 @@
+# español|english|definition in english
+id|id|Unique row identifier
+record_type|record_type|Row type: synthetic_from_study (generated from a study), published_case (real case reported in an article) or synthetic_from_case (variant of a published case)
+pmcid|pmcid|Source article in PubMed Central. Always split training and validation sets by this column
+anio_publicacion|publication_year|Publication year of the article
+licencia|license|commercial or non_commercial: use allowed by the article's license
+registro|registry|SEER or NCDB if the study is based on that registry
+grupo_tumoral|tumor_group|Tumor group of the article: sts = soft tissue sarcoma, bone, ewing, rhabdomyosarcoma, kaposi, gist, uterine, breast, mixed, other
+pais|country|Country according to the article
+periodo_diagnostico|diagnosis_period|Diagnosis period according to the article
+grupos_articulo|article_groups|Groups of the article the row belongs to (arm, stratum…)
+paciente_origen|source_patient|Published patient from which the row or the variant comes
+relaciones_propias|own_relationships|Relationships published by the article: variables, survival, both or none
+supuestos|assumptions|What had to be assumed because the article does not report it
+histologia_relacionada|histology_linked|"no" = the article pools histologies without reporting data for each one; do not use those rows to compare histologies
+tamano_grupo|tumor_size_group|Tumor size published as a range
+sexo_norm|sex_norm|Sex in common categories
+histologia_norm|histology_norm|Histology in common categories
+localizacion_norm|site_norm|Tumor site in common categories
+os_meses|os_months|Overall survival time in months, to death or last follow-up
+os_evento|os_event|1 = died; 0 = alive at last follow-up
+os_origen|os_start|Starting point of overall survival (diagnosis, surgery, start of treatment…)
+sexo|sex|Recorded sex
+histologia_definitiva|final_histology|Final diagnosis
+localizacion_principal|primary_site|Anatomical region
+hallazgo_imagen|imaging_finding|Finding on radiography, CT, MRI, ultrasound, PET or bone scan, with the test it comes from
+sintoma_debut|presenting_symptom|Initial manifestation
+tipo_cirugia|surgery_type|Procedure
+edad_diagnostico|age_at_diagnosis|Age at diagnosis, in years
+ihq|ihc|Immunohistochemistry, by marker
+hallazgo_microscopico|microscopic_finding|Histological finding without a variable of its own
+hallazgo_exploracion|physical_exam_finding|Physical examination finding
+localizacion_especifica|specific_site|Organ or segment
+recibe_cirugia|received_surgery|The tumor was operated on
+edad_otro_momento|age_at_other_time|Age at a time other than diagnosis (or unspecified)
+duracion_sintomas|symptom_duration|Time with symptoms until consultation or diagnosis
+tamano_radiologico_cm|radiological_size_cm|Maximum baseline diameter on imaging
+antecedentes_medicos|medical_history|Previous diseases without a variable of their own
+recibe_quimioterapia|received_chemotherapy|Received chemotherapy
+tipo_microscopico|microscopic_type|Microscopic pattern
+lateralidad|laterality|Right, left or midline
+farmacos|drugs|Active substances
+metastasis_sincronicas|synchronous_metastases|Present at diagnosis
+recibe_radioterapia|received_radiotherapy|Received radiotherapy
+esquema|regimen|Main regimen
+tamano_cm|tumor_size_cm|Tumor size when it is not stated whether it is radiological or pathological
+aspecto_macroscopico|gross_appearance|Macroscopic description of the tumor
+otra_analitica|other_lab_test|Laboratory test without a variable of its own
+margenes|margins|R0/R1/R2
+complicaciones_cirugia|surgical_complications|Postoperative events
+histologia_inicial|initial_histology|Original diagnosis
+metastasis_distancia|distant_metastasis|Metastasis during follow-up
+ciclos_administrados|cycles_received|Number of cycles received
+recaida_local|local_recurrence|Local recurrence during follow-up
+contexto_quimioterapia|chemotherapy_setting|Neoadjuvant, adjuvant, palliative
+tamano_patologico_cm|pathological_size_cm|Maximum diameter in the specimen
+grado_otro|grade_other|Grade by a system other than FNCLCC or unspecified
+atipia_celular|cellular_atypia|Cellular atypia
+respuesta_evaluacion|response_assessment|CR/PR/SD/PD
+ki67_pct|ki67_pct|Proliferation index, %
+extension_diagnostico|extent_at_diagnosis|Localized, advanced or metastatic
+tipo_muestra|specimen_type|Tissue or fluid
+antecedentes_quirurgicos|surgical_history|Previous operations
+indice_mitotico|mitotic_index|Mitoses per area
+sintoma|symptom|Symptom, without stating whether it is the presenting one
+antecedentes_familiares|family_history|Cancer and relationship
+metastasis_ganglionares|nodal_metastases|Lymph node involvement
+dosis_inicial|initial_dose|Dose and unit
+metastasis_pulmonares|lung_metastases|Lung involvement
+localizacion_muestra|specimen_site|Origin of the tissue
+tipo_reconstruccion|reconstruction_type|Surgical reconstruction
+indicacion_rt|rt_indication|Radiotherapy setting
+duracion_tratamiento|treatment_duration|Duration of treatment
+tipo_toxicidad|toxicity_type|CTCAE term
+recaida|recurrence|Recurrence without stating whether it is local or distant
+raza|race|Race or ethnicity
+dosis_total_gy|total_dose_gy|Dose per radiotherapy course
+hallazgo_quirurgico|surgical_finding|What was found during the operation
+localizacion_metastasis|metastasis_site|Location of the metastases
+estadio_otro|stage_other|Stage by a system other than AJCC
+resecabilidad_completa|complete_resection|No macroscopic residual tumor
+fusion_genica|gene_fusion|Fusion detected, with the gene or gene pair
+centro|center|Center of care or publication
+grupo_edad|age_group|Age in categories
+hemoglobina|hemoglobin|Hemoglobin, usually g/dL
+respuesta_sintomatica|symptomatic_response|Clinical improvement
+tipo_evento|event_type|Recurrence or progression
+tabaquismo|smoking|Never, former or current
+ano_diagnostico|diagnosis_year|Year or period of diagnosis, as a patient characteristic
+localizacion_rt|rt_site|Irradiated region
+numero_fracciones|number_of_fractions|Fractions per course
+hta|hypertension|Previous hypertension
+estancia_hospitalaria|hospital_stay|Length of hospital stay
+neoplasia_previa|previous_cancer|Another previous cancer
+diagnostico_presuntivo|presumptive_diagnosis|Diagnosis suspected before the final one
+ngs_realizado|ngs_performed|Sequencing performed
+metastasis_oseas|bone_metastases|Bone involvement
+tecnica_rt|rt_technique|Radiotherapy modality
+invasion_vascular|vascular_invasion|Vascular infiltration
+leucocitos|leukocytes|White blood cell count
+causa_fallecimiento|cause_of_death|Documented cause of death
+grado_fnclcc|fnclcc_grade|G1–G3 or not applicable
+metastasis_hepaticas|liver_metastases|Liver involvement
+sintoma_seguimiento|follow_up_symptom|Symptom after treatment or at recurrence
+gen|gene|Altered gene
+estado_vital|vital_status|Alive or dead
+tipo_alteracion|alteration_type|Fusion, SNV, indel, CNV
+otras_metastasis|other_metastases|Other sites
+plaquetas|platelets|Absolute count, 10⁹/L
+motivo_fin|reason_for_ending|Reason for ending treatment
+procedimiento_diagnostico|diagnostic_procedure|Test or biopsy used for diagnosis
+diabetes|diabetes|Previous diagnosis of diabetes
+tratamiento_activo|ongoing_treatment|On treatment at the end of the report
+profundidad|depth|Relative to the fascia
+mutacion_genica|gene_mutation|Mutation, with the gene
+otras_terapias_locales|other_local_therapies|Ablation or others
+rt_previa|previous_rt|Radiotherapy before the sarcoma
+hallazgo_endoscopico|endoscopic_finding|Endoscopy finding, with the test
+contexto_tratamiento|treatment_setting|Clinical situation
+cambio_diagnostico|diagnosis_change|Documented reclassification
+necrosis_basal_pct|baseline_necrosis_pct|Necrosis before therapy, %
+ecog_basal|baseline_ecog|Performance status 0–4
+pcr|crp|C-reactive protein, usually mg/L
+plataforma_ngs|ngs_platform|Panel used
+tipo_neoplasia_previa|previous_cancer_type|Histology of the previous cancer
+reintervencion|reoperation|New surgery
+variante|variant|Molecular description
+resecabilidad_inicial|initial_resectability|Possibility of resection
+indicacion|indication|Primary tumor, recurrence or metastasis
+transfusion|transfusion|Transfusion, with the product or timing
+perdida_sanguinea|blood_loss|Bleeding during the operation
+puntuacion_funcional|functional_score|Functional scale, with its name
+imc|bmi|Body mass index: weight/height squared
+ldh|ldh|Lactate dehydrogenase, U/L and normal limit
+tratamiento_soporte|supportive_treatment|Supportive treatment
+rechazo_tratamiento|treatment_refusal|The patient refuses a treatment
+margen_minimo_mm|minimum_margin_mm|Minimum distance
+consumo_alcohol|alcohol_use|Alcohol consumption
+tratamiento_previo|previous_treatment|Previous treatment of the sarcoma
+sindrome_hereditario|hereditary_syndrome|Germline predisposition
+cirugia_planificada|planned_surgery|Prior oncological plan
+complicacion|complication|Complication without a stated cause
+intencion_cirugia|surgery_intent|Curative or palliative
+estado_vih|hiv_status|HIV infection
+creatinina|creatinine|Usually mg/dL
+cea|cea|Carcinoembryonic antigen
+confirmacion_evento|event_confirmation|Method
+tecnica_imagen|imaging_technique|Modality
+grupo_riesgo|risk_group|Risk group, with the classification used
+metastasis_metacronicas|metachronous_metastases|After diagnosis
+tnm_patologico|pathological_tnm|Pathological stage
+metastasis_peritoneales|peritoneal_metastases|Peritoneal implants
+tratamiento_adyuvante|adjuvant_treatment|Treatment after surgery
+multifocalidad|multifocality|Several primary foci
+afp|afp|Alpha-fetoprotein
+estadio_ajcc|ajcc_stage|Stage and edition
+perdida_seguimiento|lost_to_follow_up|Documented loss to follow-up
+estado_enfermedad|disease_status|Active or no evidence of disease
+necrosis_postratamiento|post_treatment_necrosis|Necrosis after neoadjuvant therapy
+perdida_peso|weight_loss|Weight loss as an amount or yes/no
+fosfatasa_alcalina|alkaline_phosphatase|Usually U/L
+sintoma_ausente|absent_symptom|Symptom explicitly denied
+cuidados_paliativos_exclusivos|best_supportive_care_only|Supportive care only
+grado_ctcae|ctcae_grade|Grade 1–5
+antecedentes_obstetricos|obstetric_history|Pregnancies, deliveries and parity
+revision_experta_ap|expert_pathology_review|Review by a specialist
+mejor_respuesta_bor|best_overall_response|Best response reported
+ca125|ca125|CA 125
+albumina|albumin|Usually g/dL
+duracion_cirugia|surgery_duration|Duration of the operation
+motivo_no_recibir|reason_not_received|Why a specific treatment was not given
+ca19_9|ca19_9|CA 19-9
+metastasis_snc|cns_metastases|Brain or spinal cord involvement
+comite_multidisciplinar|multidisciplinary_board|Case discussed by a tumor board
+estadio_t|t_stage|T category when it is not stated whether it is clinical or pathological
+reduccion_dosis|dose_reduction|Documented reduction
+tipo_secuenciacion|sequencing_type|DNA/RNA
+duracion_seguimiento|follow_up_duration|Follow-up time
+ast|ast|Aspartate aminotransferase, U/L
+alt|alt|Alanine aminotransferase, U/L
+medicacion_habitual|regular_medication|Regular medication
+menopausia|menopause|Menopausal status
+numero_linea|line_number|Order in advanced disease
+cardiopatia|heart_disease|Previous heart disease
+profesion|occupation|Main occupation
+abordaje_quirurgico|surgical_approach|Surgical approach
+tmb|tmb|Tumor mutational burden, mutations/Mb
+estadio_n|n_stage|N category when it is not stated whether it is clinical or pathological
+peso_tumor|tumor_weight|Weight of the tumor or specimen
+bilirrubina|bilirubin|Usually mg/dL
+tratamiento_toxicidad|toxicity_management|Management measures
+resultado_ngs|ngs_result|Validity of the analysis
+numero_lesiones|number_of_lesions|Count per event
+tiempo_hasta_recaida|time_to_recurrence|Time to recurrence
+tratamiento_antibiotico|antibiotic_treatment|Antibiotics
+hospitalizacion|hospitalization|Admission due to an event
+control_clinico_publicado|published_clinical_control|Duration with therapy and local management; not PFS
+peso_kg|weight_kg|Baseline weight in kg
+anemia|anemia|Anemia diagnosed or described
+presion_arterial|blood_pressure|Blood pressure
+frecuencia_cardiaca|heart_rate|Heart rate
+drenaje|drainage|Drainage, with its type
+volumen_tumoral_cm3|tumor_volume_cm3|Tumor volume (also the volume to irradiate, GTV)
+metastasis_partes_blandas|soft_tissue_metastases|Muscle or subcutaneous tissue
+motivo_no_tratamiento|reason_no_treatment|Reason for supportive care only
+crecimiento_tumoral|tumor_growth|Growth of the tumor
+significado_clinico|clinical_significance|Variant classification
+msi|msi|Microsatellite stability
+invasion_perineural|perineural_invasion|Perineural infiltration
+estadio_m|m_stage|M category when it is not stated whether it is clinical or pathological
+hallazgo_ecg|ecg_finding|Electrocardiogram
+cd4|cd4|CD4 lymphocytes
+intencion|treatment_intent|Therapeutic goal
+fevi|lvef|Left ventricular ejection fraction, %
+pdl1|pdl1|Method and score
+centro_cirugia|surgery_center|Surgical center
+pais_origen|country_of_origin|Country or nationality
+d_dimero|d_dimer|D-dimer
+dosis_por_fraccion_gy|dose_per_fraction_gy|Radiotherapy dose per fraction
+soporte_respiratorio|respiratory_support|Oxygen, intubation or ventilation
+n_clinico|clinical_n|cN category
+traumatismo_previo|previous_trauma|Previous blow or trauma in the area
+estudio_germinal|germline_testing|Germline confirmation
+criterio_respuesta|response_criteria|RECIST or other
+tratamiento_vih|hiv_treatment|Antiretroviral treatment
+rehabilitacion|rehabilitation|Rehabilitation or physiotherapy
+estudio_molecular|molecular_testing|Molecular testing done and overall result
+estado_civil|marital_status|Marital status
+interrupciones|treatment_interruptions|Temporary suspension
+lineas_previas|previous_lines|Number of previous lines
+hematocrito|hematocrit|Hematocrit, %
+t_clinico|clinical_t|cT category
+m_clinico|clinical_m|cM category
+clase_terapeutica|therapeutic_class|Pharmacological class
+neutrofilos|neutrophils|Absolute count, 10⁹/L
+invasion_local|local_invasion|Invasion of adjacent structures
+vaf_pct|vaf_pct|Variant allele frequency, %
+origen_variante|variant_origin|Somatic or confirmed germline
+rotura_tumoral|tumor_rupture|Spillage or rupture
+talla_cm|height_cm|Height in cm
+longitud_reseccion_cm|resection_length_cm|Length of the resection
+suvmax|suvmax|Maximum uptake on PET
+latencia_postrt|post_rt_latency|Interval since previous radiotherapy
+necrosis_sin_precisar|necrosis_unspecified|Necrosis without stating whether it is before or after treatment
+vsg|esr|Erythrocyte sedimentation rate
+ensayo_clinico|clinical_trial|Participation per episode
+tolerancia_tratamiento|treatment_tolerance|Tolerance to treatment
+eritrocitos|erythrocytes|Red blood cell count
+temperatura|temperature|Body temperature
+derivacion|referral|Referral to another center or department
+relacion_tratamiento|relation_to_treatment|Causal attribution
+ciclos_planificados|planned_cycles|Planned number of cycles
+anestesia|anesthesia|Type of anesthesia
+inr|inr|International normalized ratio
+intervalo_entre_ciclos|interval_between_cycles|Days between cycles
+inmunosupresion|immunosuppression|Immunosuppressed state or immunosuppressive therapy
+glucosa|glucose|Blood glucose
+partner_fusion|fusion_partner|Partner gene
+tiempo_protrombina|prothrombin_time|Prothrombin time
+tratamiento_anticoagulante|anticoagulant_treatment|Anticoagulation
+motivo_reduccion|reason_for_reduction|Cause of the dose reduction
+segunda_neoplasia|second_cancer|Another primary tumor during follow-up
+hhv8|hhv8|Human herpesvirus 8
+saturacion_oxigeno|oxygen_saturation|Oxygen saturation
+pfs_linea|line_pfs|Start of the line to first progression or death
+amplificacion_genica|gene_amplification|Amplification, with the gene
+sarcoma_radioinducido|radiation_induced_sarcoma|Criteria for association with radiotherapy
+enfermedad_renal|kidney_disease|Previous kidney failure
+alteracion_accionable|actionable_alteration|Potential target
+indicacion_cirugia|surgery_indication|Why the patient was operated on
+sodio|sodium|Sodium
+tratamiento_local_metastasis|local_treatment_of_metastases|Local modality
+consumo_drogas|drug_use|Drug use
+fibrinogeno|fibrinogen|Fibrinogen
+ingreso_uci|icu_admission|ICU admission or days in the ICU
+paquetes_ano|pack_years|Cumulative tobacco exposure
+carga_viral_vih|hiv_viral_load|HIV viral load
+potasio|potassium|Potassium
+linfocitos|lymphocytes|Absolute count, 10⁹/L
+beta_hcg|beta_hcg|Beta-hCG
+variacion_pct|change_pct|Change from baseline, %
+nitrogeno_ureico|blood_urea_nitrogen|Blood urea nitrogen (BUN; not the same as urea)
+embarazo|pregnancy|Current pregnancy or gestational age
+neutrofilos_pct|neutrophils_pct|Neutrophils, %
+dosis_acumulada|cumulative_dose|Total dose per drug
+frecuencia_respiratoria|respiratory_rate|Respiratory rate
+area_residencia|area_of_residence|Health area, without address
+derrame_ascitis|effusion_ascites|Pleural or pericardial effusion, or ascites
+reordenamiento_genico|gene_rearrangement|Break or rearrangement by FISH, with the gene (does not prove the fusion partner)
+aptt|aptt|Activated partial thromboplastin time
+resultado_fish|fish_result|FISH result
+recuperacion_funcional|functional_recovery|Function recovered
+calcio|calcium|Serum calcium
+ggt|ggt|Gamma-glutamyl transferase
+tumor_viable_pct|viable_tumor_pct|Residual viability, %
+linfadenectomia|lymphadenectomy|Removal of lymph nodes
+fractura_patologica|pathological_fracture|Fracture caused by the tumor
+version_ctcae|ctcae_version|Edition
+alergias|allergies|Allergies
+volumen_corpuscular_medio|mean_corpuscular_volume|Mean corpuscular volume
+tiempo_hasta_metastasis|time_to_metastasis|Time to metastasis
+whoops_surgery|whoops_surgery|Unplanned resection
+seleccion_molecular|molecular_selection|Selection by target
+clasificacion_who|who_classification|Edition used
+proteinas_totales|total_protein|Total protein
+os_diagnostico|os_from_diagnosis|Diagnosis to death/censoring, as published
+nlr|nlr|Neutrophil-to-lymphocyte ratio
+retrasos|treatment_delays|Delay between doses
+celularidad_tumoral|tumor_cellularity|Percentage of tumor
+tratamiento_matched|matched_treatment|Targeted therapy received
+urea|urea|Urea
+exposicion_radiaciones|radiation_exposure|Previous occupational or medical radiation
+localizacion_recaida|recurrence_site|Where the disease recurs
+psa|psa|Prostate-specific antigen
+numero_copias|copy_number|Estimated copies
+clavien_dindo|clavien_dindo|Grade of complication
+citologia|cytology|Cytology, with the fluid or site
+hepatitis_b|hepatitis_b|Hepatitis B (serology or history)
+sindrome_paraneoplasico|paraneoplastic_syndrome|Paraneoplastic syndrome
+dfs|dfs|Disease-free resection to recurrence/death
+pais_nacimiento|country_of_birth|Country of birth
+tiempo_hasta_cirugia|time_to_surgery|Time to surgery
+cultivo|culture|Culture or isolated organism
+ferritina|ferritin|Ferritin
+diferenciacion|differentiation|FNCLCC score
+enolasa_neuronal|neuron_specific_enolase|Neuron-specific enolase (NSE)
+filtrado_glomerular|glomerular_filtration_rate|mL/min/1.73 m²
+peptido_natriuretico|natriuretic_peptide|BNP or NT-proBNP
+exposicion_ocupacional|occupational_exposure|Exposure at work
+tratamiento_complicacion|complication_treatment|Management of a complication
+fallecimiento_relacionado|treatment_related_death|Death attributed to treatment
+hemorragia_tumoral|tumor_hemorrhage|Hemorrhage within the tumor
+troponina|troponin|Troponin, with its type
+suspension_por_toxicidad|discontinuation_due_to_toxicity|Permanent discontinuation
+procalcitonina|procalcitonin|Procalcitonin
+lactato|lactate|Lactate
+tsh|tsh|Thyroid-stimulating hormone
+nuevas_lesiones|new_lesions|New lesions
+indice_charlson|charlson_index|Weighted comorbidity
+linfocitos_pct|lymphocytes_pct|Lymphocytes, %
+asa|asa|ASA classification
+intensidad_dolor|pain_intensity|Pain scale (0-10)
+seguro_medico|health_insurance|Health coverage
+rechallenge|rechallenge|Reintroduction
+via_administracion|administration_route|Route of administration
+eosinofilos|eosinophils|Eosinophils
+estructuras_resecadas|resected_structures|Organs or structures resected
+bilirrubina_directa|direct_bilirubin|Direct bilirubin
+calidad_vida|quality_of_life|Quality of life scale
+puntos_fnclcc|fnclcc_points|Points that make up the FNCLCC grade (neither the grade nor the mitotic count)
+acido_urico|uric_acid|Uric acid
+tratamiento_neoadyuvante|neoadjuvant_treatment|Treatment before surgery
+exposicion_toxicos|toxic_exposure|Contact with toxic substances at or outside work
+numero_cirugias|number_of_surgeries|Number of operations
+pauta_rt|rt_schedule|Radiotherapy schedule (sessions per week)
+anticuerpos_antinucleares|antinuclear_antibodies|Antinuclear antibodies (ANA)
+cloro|chloride|Chloride
+nct_ensayo|trial_nct|Trial identifier
+estado_hemodinamico|hemodynamic_status|Hemodynamic stability
+edad_menarquia|age_at_menarche|Age at first menstruation
+peptido_c|c_peptide|C-peptide
+insulina|insulin|Insulin
+toxicidad_persistente|persistent_toxicity|Sequela
+circulacion_extracorporea|cardiopulmonary_bypass|Cardiopulmonary bypass and clamping, with times
+fosforo|phosphorus|Phosphorus
+progresion|progression|Disease progression (yes/no)
+linfedema_cronico|chronic_lymphedema|Previous lymphedema
+ph|ph|Blood pH
+trombocitopenia|thrombocytopenia|Thrombocytopenia described
+sindrome_kasabach_merritt|kasabach_merritt_syndrome|Kasabach-Merritt phenomenon
+numero_organos|number_of_organs|Organs involved per event
+antecedentes_perinatales|perinatal_history|Birth: weeks, Apgar and problems
+evento_grave_sae|serious_adverse_event|Regulatory seriousness
+nivel_educativo|education_level|Education
+invasion_miometrial|myometrial_invasion|Invasion of the myometrium
+off_label|off_label|Off-label use
+monocitos|monocytes|Absolute count, 10⁹/L
+plr|plr|Platelet-to-lymphocyte ratio
+igf1|igf1|IGF-1
+estructuras_preservadas|preserved_structures|What is preserved during the operation
+evaluacion_funcional_pulmonar|pulmonary_function|Respiratory tests
+traslado|transfer|Transfer to another center or ward
+alteracion_citogenetica|cytogenetic_alteration|Chromosomal alteration or translocation
+paco2|paco2|Arterial pressure of CO2
+reingreso_hospitalario|hospital_readmission|Readmission
+trasplante_progenitores|stem_cell_transplant|Stem cell or bone marrow transplant
+inicio_dieta|diet_start|Diet and start of oral tolerance
+intensidad_dosis_relativa|relative_dose_intensity|Administered/planned
+adc|adc|Diffusion coefficient on MRI
+perdida_peso_pct|weight_loss_pct|Involuntary change in a defined period, %
+cortisol|cortisol|Cortisol
+superficie_corporal|body_surface_area|Body surface area (m²)
+patron_progresion|progression_pattern|New lesions or growth
+ecog_seguimiento|follow_up_ecog|ECOG after baseline
+patron_menstrual|menstrual_pattern|Menstruation and its alterations
+pao2|pao2|Arterial pressure of oxygen
+respuesta_tratamiento_previo|response_to_previous_treatment|Response to the previous line
+peso_nacimiento|birth_weight|Weight at birth
+tiempo_desde_diagnostico|time_since_diagnosis|Time elapsed since diagnosis
+hepatitis_c|hepatitis_c|Hepatitis C (serology or history)
+cierre_herida|wound_closure|Wound closure
+recibe_hormonoterapia|received_hormone_therapy|Received hormone therapy
+eber|eber|EBER (Epstein-Barr virus)
+celularidad|cellularity|Tumor cellularity under the microscope
+acth|acth|ACTH
+fase_ensayo|trial_phase|Trial phase
+nivel_socioeconomico|socioeconomic_status|Socioeconomic status
+bicarbonato|bicarbonate|Bicarbonate
+fijacion_osea|bone_fixation|Fixation or prosthesis
+comportamiento_tumoral|tumor_behavior|Benign, intermediate or malignant
+metastasis|metastasis|Metastasis without stating whether present at diagnosis or later
+cariotipo|karyotype|Karyotype
+dor|dor|Response to progression/death
+detalle_neoplasia_previa|previous_cancer_detail|Details of the previous cancer
+hemoglobina_corpuscular_media|mean_corpuscular_hemoglobin|Mean corpuscular hemoglobin
+numero_recaidas|number_of_recurrences|Number of recurrences
+ecog_inicio|ecog_at_line_start|Performance status per line
+antigeno_scc|scc_antigen|Squamous cell carcinoma antigen (SCC)
+tuberculosis|tuberculosis|Tuberculosis: contact or disease
+estado_nutricional|nutritional_status|Nutritional status
+tratamiento_recurrencia|recurrence_treatment|Treatment of the recurrence
+recibe_inmunoterapia|received_immunotherapy|Received immunotherapy
+orientacion_sexual|sexual_orientation|Sexual orientation
+igf2|igf2|IGF-2
+numero_organos_resecados|number_of_resected_organs|Organs resected en bloc
+anticonceptivos|contraceptives|Use of contraceptives
+preservacion_fertilidad|fertility_preservation|Fertility: wish and preservation
+terapia_dirigida|targeted_therapy|Received targeted therapy
+comite_molecular|molecular_board|Documented discussion
+mmr|mmr|Mismatch repair protein expression
+perfil_metilacion|methylation_profile|Methylation profile
+dosis_biologica_efectiva_gy|biologically_effective_dose_gy|Biologically effective dose (BED)
+pancitopenia|pancytopenia|Pancytopenia described
+satisfaccion_paciente|patient_satisfaction|Satisfaction or patient perspective
+destino_alta|discharge_destination|Where the patient goes at discharge
+aumento_dosis|dose_increase|Change or increase of the dose
+lipasa|lipase|Lipase
+ortesis|orthosis|Orthosis or immobilization
+nutricion_artificial|artificial_nutrition|Parenteral or tube feeding
+sangre_oculta_heces|fecal_occult_blood|Fecal occult blood
+monitorizacion_intraoperatoria|intraoperative_monitoring|Monitoring during the operation
+amilasa|amylase|Amylase
+autopsia|autopsy|Autopsy performed
+dosis_estandar_pct|standard_dose_pct|Percentage of the standard dose
+resultado_biopsia|biopsy_result|Biopsy result
+reconstruccion_vascular|vascular_reconstruction|Vascular reconstruction or anastomosis
+hba1c|hba1c|Glycated hemoglobin
+histologia_metastasis|metastasis_histology|Histology of the metastasis or recurrence
+retorno_actividad|return_to_activity|Return to work or daily life
+trigliceridos|triglycerides|Triglycerides
+il6|il6|Interleukin 6
+soporte_circulatorio|circulatory_support|ECMO or vasopressors
+hallazgo_ecografico|ultrasound_finding|Appearance on ultrasound
+oligometastasis|oligometastasis|Limited metastatic disease
+he4|he4|HE4
+acceso_expandido|expanded_access|Special program
+tiempo_hasta_diagnostico|time_to_diagnosis|Time to diagnosis
+consanguinidad_parental|parental_consanguinity|Consanguineous parents
+senal_rm|mri_signal|Signal on MRI
+clase_nyha|nyha_class|NYHA functional class
+hemostasia|hemostasis|Hemostasis during the operation
+ctdna|ctdna|Result and date
+embolizacion_preoperatoria|preoperative_embolization|Embolization before surgery
+conducta_sexual|sexual_behavior|Sexual activity and behavior
+mortalidad_30_dias|mortality_30_days|Death within the following 30 days
+recibe_tratamiento_sistemico|received_systemic_treatment|Received systemic treatment
+ganancia_peso|weight_gain|Weight gain
+exposicion_industrial|industrial_exposure|Sector and duration
+volumen_ptv_cm3|ptv_volume_cm3|Planned radiotherapy volume (PTV)
+alta_voluntaria|discharge_against_advice|Voluntary discharge or dropout
+dominancia_manual|handedness|Dominant hand
+numero_sitios_metastasicos|number_of_metastatic_sites|Sites with metastases
+estradiol|estradiol|Estradiol
+profundidad_invasion|invasion_depth|Depth of invasion
+colesterol_total|total_cholesterol|Total cholesterol
+neoplasia_simultanea|simultaneous_cancer|Another cancer at the same time as the sarcoma

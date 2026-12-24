@@ -1,0 +1,23 @@
+{
+ "deepseek-flash-low": {
+  "articulos": 20,
+  "datos": 2191,
+  "datos_estudios": 1393,
+  "superv_efectos_estudios": 310,
+  "cita_o_cifra_no_encontrada": 2,
+  "cita_corta": 121,
+  "con_cifra": 1407,
+  "variables": 1993,
+  "var_oficial": 1811,
+  "apoyo": 0,
+  "salida": 515894,
+  "celdas_ok": 1145,
+  "celdas": 1400,
+  "datos_casos": 798,
+  "nombre_oficial_pct": 90.9,
+  "cobertura_tablas_pct": 81.8,
+  "apoyo_pct": 0.0,
+  "coste_tanda": 0.349,
+  "coste_corpus": 211
+ }
+}

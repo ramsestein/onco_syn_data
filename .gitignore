@@ -1,0 +1,42 @@
+# Secrets
+.env
+*.key
+.anthropic_key
+
+# Source articles, intermediate files and the dataset: large, not distributed here
+/data/
+/salida/
+/entrega_oncologia/
+/referencia/
+
+# Working notes and unpublished manuscript: local only
+/docs/PLAN.md
+/docs/BASE.md
+/docs/REVISION_CLINICA.md
+/scripts/21_validar_conjunto.py
+/scripts/23_figuras.py
+/scripts/25_documento.js
+
+# Results: only the files listed here are published
+/results/*
+!/results/embudo.json
+!/results/comparacion_modelos.json
+!/results/resumen_modelos*.json
+!/results/cifras_documento.json
+!/results/composicion.json
+!/results/comprobacion_generador.csv
+!/results/source_articles.csv
+!/results/figuras/
+/results/figuras/*
+!/results/figuras/flow_en.png
+!/results/figuras/coherence_en.png
+
+# Python, editors, Office
+.venv/
+__pycache__/
+*.pyc
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+~$*

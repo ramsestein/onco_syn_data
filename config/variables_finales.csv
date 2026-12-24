@@ -1,0 +1,465 @@
+variable,tipo,definicion,articulos,estudios,casos,base
+sexo,diccionario,Sexo registrado,9369,3008,6361,estudios
+histologia_definitiva,diccionario,Diagnóstico final,8560,2250,6310,estudios
+localizacion_principal,diccionario,Región anatómica,6938,1852,5086,estudios
+hallazgo_imagen,diccionario,"Hallazgo de radiografía, TC, RM, ecografía, PET o gammagrafía; la prueba va en nivel",6296,207,6089,estudios
+sintoma_debut,diccionario,Manifestación inicial,6223,377,5846,estudios
+tipo_cirugia,diccionario,Procedimiento,6121,667,5454,estudios
+edad_diagnostico,diccionario,Años al diagnóstico,6065,1550,4515,estudios
+ihq,diccionario,Inmunohistoquímica; el marcador va en nivel,5464,388,5076,estudios
+hallazgo_microscopico,diccionario,"Hallazgo histológico sin variable propia; cuál, en nivel",5051,101,4950,estudios
+hallazgo_exploracion,diccionario,"Hallazgo de la exploración física; cuál, en nivel",4863,66,4797,estudios
+localizacion_especifica,diccionario,Órgano o segmento,4715,446,4269,estudios
+recibe_cirugia,diccionario,Se operó el tumor,4118,612,3506,estudios
+edad_otro_momento,diccionario,Edad medida en un momento distinto del diagnóstico (o sin especificar),3797,1656,2141,estudios
+duracion_sintomas,diccionario,Tiempo de síntomas hasta la consulta o el diagnóstico,3660,139,3521,estudios
+tamano_radiologico_cm,diccionario,Diámetro máximo basal,3608,170,3438,estudios
+antecedentes_medicos,diccionario,"Enfermedades previas sin variable propia; una por entrada, en nivel",3471,165,3306,estudios
+recibe_quimioterapia,diccionario,Recibió quimioterapia,3320,863,2457,estudios
+tipo_microscopico,diccionario,Patrón microscópico,3296,114,3182,estudios
+lateralidad,diccionario,"Derecha, izquierda o central",3287,155,3132,estudios
+farmacos,diccionario,Principios activos,3277,123,3154,estudios
+supervivencia: estado vital del caso,desenlace,,3164,0,3164,casos
+metastasis_sincronicas,diccionario,Presentes al diagnóstico,3045,553,2492,estudios
+recibe_radioterapia,diccionario,Recibió radioterapia,2993,866,2127,estudios
+esquema,diccionario,Régimen principal,2941,356,2585,estudios
+tamano_cm,diccionario,Tamaño tumoral cuando no se dice si es radiológico o patológico,2866,1211,1655,estudios
+aspecto_macroscopico,diccionario,Descripción macroscópica del tumor,2835,70,2765,estudios
+otra_analitica,diccionario,"Análisis sin variable propia; cuál, en nivel",2695,45,2650,estudios
+margenes,diccionario,R0/R1/R2,2674,693,1981,estudios
+complicaciones_cirugia,diccionario,Eventos posoperatorios,2525,371,2154,estudios
+histologia_inicial,diccionario,Diagnóstico original,2497,70,2427,estudios
+metastasis_distancia,diccionario,Metástasis durante el seguimiento,2317,406,1911,estudios
+ciclos_administrados,diccionario,Número recibido,2072,236,1836,estudios
+recaida_local,diccionario,Recaída local durante el seguimiento,2020,457,1563,estudios
+contexto_quimioterapia,diccionario,"Neoadyuvante, adyuvante, paliativa",2020,210,1810,estudios
+tamano_patologico_cm,diccionario,Diámetro máximo en pieza,2012,51,1961,estudios
+supervivencia: os,desenlace,,1922,1922,0,estudios
+grado_otro,diccionario,Grado por un sistema distinto del FNCLCC o sin especificar,1854,646,1208,estudios
+atipia_celular,diccionario,Atipia celular,1836,39,1797,estudios
+respuesta_evaluacion,diccionario,RC/RP/EE/PE,1804,341,1463,estudios
+ki67_pct,diccionario,Proliferación,1799,134,1665,estudios
+extension_diagnostico,diccionario,"Localizada, avanzada o metastásica",1711,374,1337,estudios
+supervivencia: seguimiento,desenlace,,1688,1688,0,estudios
+tipo_muestra,diccionario,Tejido o líquido,1677,38,1639,estudios
+antecedentes_quirurgicos,diccionario,Operaciones previas,1623,125,1498,estudios
+indice_mitotico,diccionario,Mitosis por superficie,1613,138,1475,estudios
+sintoma,nueva,"Síntoma sin precisar si es el del debut; cuál, en nivel",1609,69,1540,estudios
+antecedentes_familiares,diccionario,Cáncer y parentesco,1585,53,1532,estudios
+metastasis_ganglionares,diccionario,Afectación ganglionar,1561,187,1374,estudios
+dosis_inicial,diccionario,Dosis y unidad,1516,79,1437,estudios
+metastasis_pulmonares,diccionario,Afectación pulmonar,1493,284,1209,estudios
+localizacion_muestra,diccionario,Origen del tejido,1478,41,1437,estudios
+tipo_reconstruccion,diccionario,Reconstrucción quirúrgica,1451,145,1306,estudios
+indicacion_rt,diccionario,Contexto,1447,122,1325,estudios
+duracion_tratamiento,diccionario,Duración del tratamiento,1387,137,1250,estudios
+tipo_toxicidad,diccionario,Término CTCAE,1387,421,966,estudios
+recaida,diccionario,Recaída sin decir si es local o a distancia,1368,321,1047,estudios
+raza,diccionario,Raza o etnia,1303,464,839,estudios
+dosis_total_gy,diccionario,Dosis por curso,1258,227,1031,estudios
+hallazgo_quirurgico,nueva,"Lo encontrado durante la operación; cuál, en nivel",1249,2,1247,casos
+localizacion_metastasis,diccionario,Dónde están las metástasis,1211,341,870,estudios
+estadio_otro,diccionario,Estadio por un sistema distinto del AJCC (decir cuál en nivel),1167,517,650,estudios
+resecabilidad_completa,diccionario,Ausencia de residuo macroscópico,1122,60,1062,estudios
+fusion_genica,diccionario,Fusión detectada; el gen o la pareja van en nivel,1076,172,904,estudios
+centro,diccionario,Centro de atención o publicación,1016,108,908,estudios
+grupo_edad,diccionario,Edad por categorías,1003,954,49,estudios
+hemoglobina,diccionario,g/dL,985,89,896,estudios
+respuesta_sintomatica,diccionario,Mejoría clínica,962,13,949,casos
+tipo_evento,diccionario,Recaída o progresión,916,35,881,estudios
+tabaquismo,diccionario,"Nunca, previo o activo",911,143,768,estudios
+ano_diagnostico,diccionario,"Año o periodo de diagnóstico, como característica del paciente",907,154,753,estudios
+localizacion_rt,diccionario,Región irradiada,838,24,814,estudios
+numero_fracciones,diccionario,Fracciones por curso,835,63,772,estudios
+hta,diccionario,Hipertensión previa,822,84,738,estudios
+estancia_hospitalaria,nueva,Duración del ingreso,815,132,683,estudios
+neoplasia_previa,diccionario,Otro cáncer previo,815,85,730,estudios
+diagnostico_presuntivo,nueva,Diagnóstico sospechado antes del definitivo,802,23,779,estudios
+ngs_realizado,diccionario,Secuenciación efectuada,794,20,774,estudios
+metastasis_oseas,diccionario,Afectación ósea,761,159,602,estudios
+tecnica_rt,diccionario,Modalidad,743,86,657,estudios
+invasion_vascular,diccionario,Infiltración vascular,723,83,640,estudios
+leucocitos,nueva,Recuento de leucocitos,717,54,663,estudios
+causa_fallecimiento,diccionario,Causa documentada,700,190,510,estudios
+grado_fnclcc,diccionario,G1–G3 o no aplicable,679,351,328,estudios
+metastasis_hepaticas,diccionario,Afectación hepática,672,124,548,estudios
+supervivencia: otro,desenlace,,657,657,0,estudios
+sintoma_seguimiento,nueva,"Síntoma después del tratamiento o en la recaída; cuál, en nivel",657,8,649,casos
+gen,diccionario,Gen alterado,652,61,591,estudios
+estado_vital,diccionario,Vivo o fallecido,630,613,17,estudios
+tipo_alteracion,diccionario,"Fusión, SNV, indel, CNV",611,30,581,estudios
+supervivencia: pfs,desenlace,,602,602,0,estudios
+otras_metastasis,diccionario,Otros sitios,599,89,510,estudios
+plaquetas,diccionario,Recuento absoluto 10⁹/L,591,70,521,estudios
+motivo_fin,diccionario,Causa de finalización,579,85,494,estudios
+procedimiento_diagnostico,nueva,Prueba o biopsia para el diagnóstico,564,68,496,estudios
+diabetes,diccionario,Diagnóstico previo,561,120,441,estudios
+tratamiento_activo,diccionario,Al cierre del caso,557,30,527,estudios
+profundidad,diccionario,Respecto a fascia,547,255,292,estudios
+mutacion_genica,diccionario,Mutación; el gen va en nivel,538,153,385,estudios
+otras_terapias_locales,diccionario,Ablación u otras,534,24,510,estudios
+rt_previa,diccionario,Radioterapia antes del sarcoma,526,184,342,estudios
+hallazgo_endoscopico,nueva,"Hallazgo de endoscopia (la prueba, en nivel)",524,3,521,casos
+contexto_tratamiento,diccionario,Situación clínica,518,20,498,estudios
+cambio_diagnostico,diccionario,Reclasificación documentada,517,32,485,estudios
+necrosis_basal_pct,diccionario,Necrosis antes de terapia,516,28,488,estudios
+ecog_basal,diccionario,Estado funcional 0–4,492,371,121,estudios
+pcr,diccionario,mg/L,490,59,431,estudios
+plataforma_ngs,diccionario,Panel utilizado,488,15,473,casos
+tipo_neoplasia_previa,diccionario,Histología del cáncer previo,488,46,442,estudios
+reintervencion,diccionario,Nueva cirugía,465,154,311,estudios
+variante,diccionario,Descripción molecular,452,50,402,estudios
+resecabilidad_inicial,diccionario,Posibilidad de resección,450,16,434,casos
+indicacion,diccionario,"Primario, recaída o metástasis",436,164,272,estudios
+transfusion,nueva,"Transfusión; qué producto o cuándo, en nivel",431,59,372,estudios
+perdida_sanguinea,nueva,Sangrado durante la operación,430,95,335,estudios
+puntuacion_funcional,diccionario,Escala funcional (nombre de la escala en nivel),425,187,238,estudios
+imc,diccionario,Peso/talla al cuadrado,421,233,188,estudios
+ldh,diccionario,U/L y límite normal,418,91,327,estudios
+tratamiento_soporte,nueva,"Tratamiento de soporte; cuál, en nivel",413,4,409,casos
+rechazo_tratamiento,nueva,"El paciente rechaza un tratamiento; cuál, en nivel",412,6,406,casos
+margen_minimo_mm,diccionario,Distancia mínima,400,37,363,estudios
+consumo_alcohol,diccionario,Gramos semanales,400,23,377,estudios
+tratamiento_previo,nueva,"Tratamiento previo del sarcoma; cuál, en nivel",397,159,238,estudios
+sindrome_hereditario,diccionario,Predisposición constitucional,397,72,325,estudios
+cirugia_planificada,diccionario,Plan oncológico previo,393,4,389,casos
+complicacion,nueva,"Complicación sin causa precisada; cuál, en nivel",392,48,344,estudios
+supervivencia: dfs_rfs,desenlace,,387,387,0,estudios
+intencion_cirugia,diccionario,Curativa o paliativa,379,12,367,casos
+estado_vih,diccionario,Infección por VIH,377,62,315,estudios
+creatinina,diccionario,mg/dL,375,23,352,estudios
+cea,nueva,Antígeno carcinoembrionario,371,14,357,casos
+confirmacion_evento,diccionario,Método,356,4,352,casos
+tecnica_imagen,diccionario,Modalidad,356,58,298,estudios
+grupo_riesgo,diccionario,Grupo de riesgo (decir la clasificación en nivel),355,127,228,estudios
+metastasis_metacronicas,diccionario,Posteriores al diagnóstico,354,33,321,estudios
+tnm_patologico,diccionario,Estadio patológico,351,14,337,casos
+metastasis_peritoneales,diccionario,Implantes peritoneales,347,40,307,estudios
+tratamiento_adyuvante,nueva,"Tratamiento tras la cirugía; cuál, en nivel",347,102,245,estudios
+multifocalidad,diccionario,Varios focos primarios,345,113,232,estudios
+afp,nueva,Alfafetoproteína,342,18,324,casos
+estadio_ajcc,diccionario,Estadio y edición,340,198,142,estudios
+perdida_seguimiento,diccionario,Pérdida documentada,339,86,253,estudios
+estado_enfermedad,diccionario,Activa o sin evidencia,337,168,169,estudios
+necrosis_postratamiento,diccionario,Necrosis tras neoadyuvancia,337,160,177,estudios
+perdida_peso,nueva,Pérdida de peso en cantidad o sí/no,335,5,330,casos
+fosfatasa_alcalina,diccionario,U/L,330,64,266,estudios
+sintoma_ausente,nueva,"Síntoma negado expresamente; cuál, en nivel",328,0,328,casos
+cuidados_paliativos_exclusivos,diccionario,Soporte exclusivo,326,9,317,casos
+grado_ctcae,diccionario,Grado 1–5,326,87,239,estudios
+antecedentes_obstetricos,nueva,"Embarazos, partos y paridad; cuál, en nivel",321,43,278,estudios
+revision_experta_ap,diccionario,Revisión por especialista,320,12,308,casos
+mejor_respuesta_bor,diccionario,Mejor respuesta comunicada,317,168,149,estudios
+ca125,nueva,CA 125,316,32,284,estudios
+albumina,diccionario,g/dL,310,66,244,estudios
+duracion_cirugia,nueva,Duración de la operación,307,104,203,estudios
+motivo_no_recibir,nueva,"Por qué no se dio un tratamiento concreto; cuál, en nivel",306,33,273,estudios
+supervivencia: lrfs,desenlace,,305,305,0,estudios
+ca19_9,nueva,CA 19-9,305,18,287,casos
+metastasis_snc,diccionario,Afectación cerebral o medular,303,53,250,estudios
+comite_multidisciplinar,nueva,Caso discutido en comité,302,2,300,casos
+estadio_t,diccionario,Categoría T cuando no se dice si es clínica o patológica,299,155,144,estudios
+supervivencia: dss,desenlace,,290,290,0,estudios
+reduccion_dosis,diccionario,Reducción documentada,290,96,194,estudios
+tipo_secuenciacion,diccionario,DNA/RNA,288,4,284,casos
+duracion_seguimiento,nueva,Tiempo de seguimiento,283,64,219,estudios
+ast,diccionario,U/L,278,13,265,casos
+alt,diccionario,U/L,278,15,263,casos
+medicacion_habitual,nueva,Medicación de base,276,6,270,casos
+menopausia,diccionario,Estado menopáusico,269,92,177,estudios
+numero_linea,diccionario,Orden en enfermedad avanzada,268,72,196,estudios
+cardiopatia,diccionario,Enfermedad cardíaca previa,256,46,210,estudios
+profesion,diccionario,Ocupación principal,253,24,229,estudios
+abordaje_quirurgico,nueva,Vía de abordaje,253,48,205,estudios
+tmb,diccionario,Mutaciones/Mb,252,61,191,estudios
+estadio_n,diccionario,"Categoría N, igual",250,124,126,estudios
+peso_tumor,nueva,Peso del tumor o de la pieza,245,4,241,casos
+bilirrubina,diccionario,mg/dL,245,12,233,casos
+tratamiento_toxicidad,diccionario,Medidas de manejo,239,4,235,casos
+resultado_ngs,diccionario,Validez del análisis,239,14,225,casos
+supervivencia: dmfs,desenlace,,236,236,0,estudios
+numero_lesiones,diccionario,Recuento por evento,231,65,166,estudios
+tiempo_hasta_recaida,nueva,Tiempo hasta la recaída,230,36,194,estudios
+tratamiento_antibiotico,nueva,Antibióticos,226,5,221,casos
+hospitalizacion,diccionario,Ingreso por evento,225,11,214,casos
+control_clinico_publicado,diccionario,Duración con terapia y manejo local; no PFS,224,5,219,casos
+peso_kg,diccionario,Peso basal en kg,220,56,164,estudios
+anemia,nueva,Anemia diagnosticada o descrita,219,20,199,estudios
+presion_arterial,nueva,Tensión arterial,219,9,210,casos
+frecuencia_cardiaca,nueva,Frecuencia cardíaca,216,7,209,casos
+drenaje,nueva,Drenaje (tipo en nivel),214,4,210,casos
+volumen_tumoral_cm3,diccionario,"Volumen del tumor (también el volumen a irradiar, GTV)",212,143,69,estudios
+metastasis_partes_blandas,diccionario,Músculo o subcutáneo,212,27,185,estudios
+motivo_no_tratamiento,diccionario,Motivo de soporte exclusivo,208,6,202,casos
+crecimiento_tumoral,nueva,Crecimiento del tumor,207,5,202,casos
+significado_clinico,diccionario,Clasificación de variante,206,11,195,casos
+msi,diccionario,Estabilidad microsatelital,205,32,173,estudios
+invasion_perineural,diccionario,Infiltración perineural,199,11,188,casos
+estadio_m,diccionario,"Categoría M, igual",196,78,118,estudios
+hallazgo_ecg,nueva,Electrocardiograma,195,1,194,casos
+cd4,nueva,Linfocitos CD4,189,67,122,estudios
+intencion,diccionario,Objetivo terapéutico,188,17,171,casos
+fevi,diccionario,Porcentaje de eyección,188,25,163,estudios
+pdl1,diccionario,Método y puntuación,186,50,136,estudios
+centro_cirugia,diccionario,Centro quirúrgico,183,28,155,estudios
+pais_origen,nueva,País o nacionalidad,181,28,153,estudios
+d_dimero,nueva,Dímero D,180,14,166,casos
+supervivencia: efs,desenlace,,178,178,0,estudios
+dosis_por_fraccion_gy,nueva,Dosis de radioterapia por fracción,174,29,145,estudios
+soporte_respiratorio,nueva,"Oxígeno, intubación o ventilación; cuál, en nivel",172,3,169,casos
+n_clinico,diccionario,Categoría cN,172,30,142,estudios
+traumatismo_previo,nueva,Golpe o traumatismo previo en la zona,170,2,168,casos
+estudio_germinal,diccionario,Confirmación constitucional,168,9,159,casos
+criterio_respuesta,diccionario,RECIST u otro,166,2,164,casos
+tratamiento_vih,diccionario,Tratamiento antirretroviral,164,43,121,estudios
+rehabilitacion,nueva,Rehabilitación o fisioterapia,160,0,160,casos
+estudio_molecular,nueva,Se hizo estudio molecular y resultado general,160,6,154,casos
+estado_civil,diccionario,Estado civil,159,88,71,estudios
+interrupciones,diccionario,Suspensión temporal,159,20,139,estudios
+lineas_previas,nueva,Número de líneas previas,158,154,4,estudios
+hematocrito,nueva,Hematocrito (%),157,11,146,casos
+t_clinico,diccionario,Categoría cT,157,18,139,casos
+m_clinico,diccionario,Categoría cM,156,16,140,casos
+clase_terapeutica,diccionario,Clase farmacológica,153,7,146,casos
+neutrofilos,diccionario,Recuento absoluto 10⁹/L,152,41,111,estudios
+invasion_local,nueva,"Invasión de estructuras vecinas; cuál, en nivel",152,24,128,estudios
+vaf_pct,diccionario,Frecuencia alélica,150,11,139,casos
+origen_variante,diccionario,Somático o germinal confirmado,149,4,145,casos
+rotura_tumoral,diccionario,Derrame o rotura,148,16,132,casos
+talla_cm,diccionario,Altura en cm,147,27,120,estudios
+longitud_reseccion_cm,diccionario,Longitud de la resección,145,25,120,estudios
+suvmax,nueva,Captación máxima en PET,144,45,99,estudios
+latencia_postrt,diccionario,Intervalo desde RT previa,140,37,103,estudios
+necrosis_sin_precisar,nueva,Necrosis sin decir si es antes o después del tratamiento,138,70,68,estudios
+vsg,nueva,Velocidad de sedimentación,138,9,129,casos
+ensayo_clinico,diccionario,Participación por episodio,135,34,101,estudios
+tolerancia_tratamiento,nueva,Tolerancia al tratamiento,135,0,135,casos
+eritrocitos,nueva,Recuento de eritrocitos,134,9,125,casos
+temperatura,nueva,Temperatura corporal,134,0,134,casos
+derivacion,nueva,Derivación a otro centro o servicio,132,11,121,casos
+relacion_tratamiento,diccionario,Atribución causal,132,3,129,casos
+ciclos_planificados,diccionario,Número previsto,132,5,127,casos
+anestesia,nueva,Tipo de anestesia,132,7,125,casos
+inr,nueva,INR,131,8,123,casos
+intervalo_entre_ciclos,nueva,Días entre ciclos,130,2,128,casos
+inmunosupresion,diccionario,Estado o terapia inmunosupresora,128,21,107,estudios
+glucosa,nueva,Glucosa en sangre,128,7,121,casos
+partner_fusion,diccionario,Gen asociado,126,2,124,casos
+tiempo_protrombina,nueva,Tiempo de protrombina,125,9,116,casos
+tratamiento_anticoagulante,nueva,Anticoagulación,124,2,122,casos
+motivo_reduccion,diccionario,Causa,124,20,104,estudios
+segunda_neoplasia,diccionario,Otro tumor primario durante el seguimiento,123,40,83,estudios
+hhv8,diccionario,Virus del herpes humano 8,122,19,103,casos
+saturacion_oxigeno,nueva,Saturación de oxígeno,122,1,121,casos
+pfs_linea,diccionario,Inicio a primera progresión o muerte,122,30,92,estudios
+amplificacion_genica,nueva,"Amplificación; el gen, en nivel",122,30,92,estudios
+sarcoma_radioinducido,diccionario,Criterios de asociación a RT,119,29,90,estudios
+enfermedad_renal,diccionario,Insuficiencia renal previa,117,26,91,estudios
+alteracion_accionable,diccionario,Diana potencial,116,25,91,estudios
+indicacion_cirugia,nueva,Por qué se operó,116,14,102,casos
+sodio,nueva,Sodio,116,6,110,casos
+tratamiento_local_metastasis,diccionario,Modalidad local,115,20,95,estudios
+consumo_drogas,nueva,Consumo de drogas,113,4,109,casos
+fibrinogeno,nueva,Fibrinógeno,112,17,95,casos
+ingreso_uci,nueva,Paso por la UCI o días en ella,112,34,78,estudios
+paquetes_ano,diccionario,Exposición acumulada,112,9,103,casos
+carga_viral_vih,nueva,Carga viral del VIH,108,28,80,estudios
+potasio,nueva,Potasio,108,0,108,casos
+linfocitos,diccionario,Recuento absoluto 10⁹/L,106,39,67,estudios
+beta_hcg,nueva,Beta-hCG,106,3,103,casos
+variacion_pct,diccionario,Cambio respecto a basal,106,22,84,estudios
+nitrogeno_ureico,nueva,Nitrógeno ureico (BUN; no es lo mismo que la urea),106,3,103,casos
+embarazo,nueva,Embarazo en curso o edad gestacional,105,10,95,casos
+neutrofilos_pct,nueva,Neutrófilos en %,104,4,100,casos
+dosis_acumulada,diccionario,Dosis total por fármaco,104,40,64,estudios
+frecuencia_respiratoria,nueva,Frecuencia respiratoria,102,0,102,casos
+area_residencia,diccionario,Área sanitaria sin dirección,100,23,77,estudios
+derrame_ascitis,nueva,"Derrame pleural, pericárdico o ascitis; cuál, en nivel",99,26,73,estudios
+reordenamiento_genico,nueva,"Rotura o reordenamiento por FISH; el gen, en nivel (no prueba la pareja de fusión)",98,11,87,casos
+aptt,nueva,Tiempo de tromboplastina parcial,97,7,90,casos
+resultado_fish,nueva,Resultado de FISH,96,11,85,casos
+recuperacion_funcional,nueva,Función recuperada,95,14,81,casos
+calcio,nueva,Calcio sérico,94,8,86,casos
+ggt,nueva,Gamma-GT,93,7,86,casos
+tumor_viable_pct,diccionario,Viabilidad residual,93,26,67,estudios
+linfadenectomia,nueva,Extirpación de ganglios,91,44,47,estudios
+fractura_patologica,nueva,Fractura por el tumor,88,67,21,estudios
+version_ctcae,diccionario,Edición,88,15,73,casos
+alergias,nueva,Alergias,85,1,84,casos
+volumen_corpuscular_medio,nueva,Volumen corpuscular medio,83,3,80,casos
+tiempo_hasta_metastasis,nueva,Tiempo hasta la metástasis,82,16,66,casos
+whoops_surgery,diccionario,Resección no planificada,82,43,39,estudios
+seleccion_molecular,diccionario,Elección por diana,81,1,80,casos
+clasificacion_who,diccionario,Edición utilizada,81,4,77,casos
+proteinas_totales,nueva,Proteínas totales,81,5,76,casos
+os_diagnostico,diccionario,Diagnóstico a muerte/censura,79,49,30,estudios
+nlr,diccionario,Neutrófilos/linfocitos,77,71,6,estudios
+retrasos,diccionario,Demora entre dosis,77,29,48,estudios
+celularidad_tumoral,diccionario,Porcentaje de tumor,76,17,59,casos
+tratamiento_matched,diccionario,Terapia dirigida recibida,75,17,58,casos
+urea,nueva,Urea,75,2,73,casos
+exposicion_radiaciones,diccionario,Radiación previa ocupacional o médica,74,7,67,casos
+localizacion_recaida,nueva,Dónde recae,74,49,25,estudios
+psa,nueva,PSA,73,2,71,casos
+numero_copias,diccionario,Copias estimadas,72,6,66,casos
+clavien_dindo,diccionario,Grado de complicación,72,52,20,estudios
+citologia,nueva,"Citología; de qué líquido o sitio, en nivel",71,4,67,casos
+hepatitis_b,nueva,Hepatitis B (serología o antecedente),71,2,69,casos
+sindrome_paraneoplasico,nueva,"Síndrome paraneoplásico; cuál, en nivel",71,2,69,casos
+dfs,diccionario,Resección libre de enfermedad a recaída/muerte,71,8,63,casos
+pais_nacimiento,diccionario,País de nacimiento,70,6,64,casos
+tiempo_hasta_cirugia,nueva,Tiempo hasta operar,69,13,56,casos
+cultivo,nueva,"Cultivo o germen aislado; cuál, en nivel",69,4,65,casos
+ferritina,nueva,Ferritina,69,1,68,casos
+diferenciacion,diccionario,Puntuación FNCLCC,68,6,62,casos
+enolasa_neuronal,nueva,Enolasa neuronal específica (NSE),68,0,68,casos
+filtrado_glomerular,diccionario,"mL/min/1,73 m²",68,12,56,casos
+peptido_natriuretico,nueva,"BNP o NT-proBNP (cuál, en nivel)",63,8,55,casos
+exposicion_ocupacional,nueva,Exposición en el trabajo,63,4,59,casos
+tratamiento_complicacion,nueva,Manejo de una complicación,61,3,58,casos
+fallecimiento_relacionado,diccionario,Muerte atribuida al tratamiento,61,48,13,estudios
+hemorragia_tumoral,nueva,Hemorragia dentro del tumor,61,25,36,estudios
+troponina,nueva,Troponina (tipo en nivel),61,7,54,casos
+suspension_por_toxicidad,diccionario,Suspensión definitiva,61,21,40,estudios
+procalcitonina,nueva,Procalcitonina,60,3,57,casos
+lactato,nueva,Lactato,60,1,59,casos
+tsh,nueva,TSH,59,3,56,casos
+nuevas_lesiones,diccionario,Lesiones nuevas,58,2,56,casos
+indice_charlson,diccionario,Comorbilidad ponderada,55,54,1,estudios
+linfocitos_pct,nueva,Linfocitos en %,55,2,53,casos
+asa,nueva,Clasificación ASA,53,43,10,estudios
+intensidad_dolor,nueva,Escala de dolor (0-10),53,12,41,casos
+seguro_medico,diccionario,Cobertura sanitaria,51,44,7,estudios
+rechallenge,diccionario,Reintroducción,50,3,47,casos
+via_administracion,nueva,Vía de administración,49,0,49,casos
+eosinofilos,nueva,Eosinófilos,49,3,46,casos
+estructuras_resecadas,nueva,Órganos o estructuras resecados,49,28,21,estudios
+bilirrubina_directa,nueva,Bilirrubina directa,49,1,48,casos
+calidad_vida,nueva,Escala de calidad de vida,49,5,44,casos
+puntos_fnclcc,nueva,"Puntos que forman el grado FNCLCC (no son el grado ni el recuento de mitosis); cuál, en nivel",48,3,45,casos
+acido_urico,nueva,Ácido úrico,48,0,48,casos
+tratamiento_neoadyuvante,nueva,"Tratamiento antes de la cirugía; cuál, en nivel",48,39,9,estudios
+exposicion_toxicos,nueva,Contacto con tóxicos fuera o dentro del trabajo,48,1,47,casos
+numero_cirugias,nueva,Número de operaciones,47,38,9,estudios
+pauta_rt,nueva,Pauta de radioterapia (sesiones por semana),47,14,33,casos
+anticuerpos_antinucleares,nueva,Anticuerpos antinucleares (ANA),45,0,45,casos
+cloro,nueva,Cloro,44,0,44,casos
+nct_ensayo,diccionario,Identificador,44,2,42,casos
+estado_hemodinamico,nueva,Estabilidad hemodinámica,43,2,41,casos
+edad_menarquia,nueva,Edad de la primera regla,43,6,37,casos
+peptido_c,nueva,Péptido C,43,0,43,casos
+insulina,nueva,Insulina,43,0,43,casos
+toxicidad_persistente,diccionario,Secuela,43,1,42,casos
+circulacion_extracorporea,nueva,"Circulación extracorpórea y pinzamiento; tiempos, en nivel",42,3,39,casos
+fosforo,nueva,Fósforo,42,5,37,casos
+progresion,nueva,Progresión de la enfermedad (sí/no),42,22,20,estudios
+linfedema_cronico,diccionario,Linfedema previo,42,8,34,casos
+ph,nueva,pH de la sangre,41,0,41,casos
+trombocitopenia,nueva,Trombocitopenia descrita,41,9,32,casos
+sindrome_kasabach_merritt,nueva,Fenómeno de Kasabach-Merritt,41,4,37,casos
+numero_organos,diccionario,Órganos afectados por evento,41,37,4,estudios
+antecedentes_perinatales,nueva,"Nacimiento: semanas, Apgar y problemas",41,3,38,casos
+evento_grave_sae,diccionario,Gravedad regulatoria,41,23,18,estudios
+nivel_educativo,nueva,Estudios,40,37,3,estudios
+invasion_miometrial,nueva,Invasión del miometrio,40,18,22,casos
+off_label,diccionario,Uso fuera de indicación,40,4,36,casos
+monocitos,diccionario,Recuento absoluto 10⁹/L,39,9,30,casos
+plr,diccionario,Plaquetas/linfocitos,39,36,3,estudios
+igf1,nueva,IGF-1,39,3,36,casos
+estructuras_preservadas,nueva,Lo que se conserva en la operación,39,5,34,casos
+evaluacion_funcional_pulmonar,nueva,Pruebas respiratorias,39,5,34,casos
+traslado,nueva,Traslado de centro o planta,39,1,38,casos
+alteracion_citogenetica,nueva,Alteración cromosómica o translocación,39,5,34,casos
+paco2,nueva,Presión arterial de CO2,39,0,39,casos
+reingreso_hospitalario,nueva,Reingreso,38,14,24,casos
+trasplante_progenitores,nueva,Trasplante de células madre o médula,38,8,30,casos
+inicio_dieta,nueva,Dieta e inicio de la tolerancia oral,38,0,38,casos
+intensidad_dosis_relativa,diccionario,Administrada/planificada,38,36,2,estudios
+adc,nueva,Coeficiente de difusión en RM,37,30,7,estudios
+perdida_peso_pct,diccionario,Cambio involuntario en periodo definido,37,3,34,casos
+cortisol,nueva,Cortisol,37,0,37,casos
+superficie_corporal,nueva,Superficie corporal (m²),36,21,15,estudios
+patron_progresion,diccionario,Nuevas lesiones o crecimiento,36,5,31,casos
+ecog_seguimiento,nueva,ECOG posterior al basal,36,2,34,casos
+patron_menstrual,nueva,Regla y sus alteraciones,36,2,34,casos
+pao2,nueva,Presión arterial de oxígeno,35,0,35,casos
+respuesta_tratamiento_previo,nueva,Respuesta a la línea anterior,35,1,34,casos
+peso_nacimiento,nueva,Peso al nacer,35,6,29,casos
+tiempo_desde_diagnostico,nueva,Tiempo transcurrido desde el diagnóstico,35,21,14,estudios
+hepatitis_c,nueva,Hepatitis C (serología o antecedente),34,0,34,casos
+cierre_herida,nueva,Cierre de la herida,34,5,29,casos
+recibe_hormonoterapia,nueva,Recibió tratamiento hormonal,34,15,19,casos
+eber,nueva,EBER (virus de Epstein-Barr),34,1,33,casos
+celularidad,nueva,Celularidad del tumor al microscopio,33,23,10,estudios
+acth,nueva,ACTH,33,1,32,casos
+fase_ensayo,diccionario,Fase del ensayo,33,3,30,casos
+nivel_socioeconomico,nueva,Nivel socioeconómico,32,20,12,estudios
+bicarbonato,nueva,Bicarbonato,32,0,32,casos
+fijacion_osea,nueva,Fijación o prótesis,32,15,17,casos
+comportamiento_tumoral,nueva,"Benigno, intermedio o maligno",32,17,15,casos
+metastasis,nueva,Metástasis sin decir si son del debut o posteriores,32,30,2,estudios
+cariotipo,nueva,Cariotipo,32,0,32,casos
+dor,diccionario,Respuesta a progresión/muerte,32,13,19,casos
+detalle_neoplasia_previa,nueva,"Detalles del cáncer previo; cuál, en nivel",32,2,30,casos
+hemoglobina_corpuscular_media,nueva,Hemoglobina corpuscular media,31,2,29,casos
+numero_recaidas,nueva,Número de recaídas,31,22,9,estudios
+ecog_inicio,diccionario,Estado funcional por línea,31,1,30,casos
+antigeno_scc,nueva,Antígeno de carcinoma escamoso (SCC),31,0,31,casos
+tuberculosis,nueva,Tuberculosis: contacto o enfermedad,30,3,27,casos
+estado_nutricional,nueva,Estado nutricional,30,7,23,casos
+tratamiento_recurrencia,nueva,Tratamiento de la recaída,30,24,6,estudios
+recibe_inmunoterapia,nueva,Recibió inmunoterapia,30,10,20,casos
+orientacion_sexual,nueva,Orientación sexual,30,3,27,casos
+igf2,nueva,IGF-2,30,0,30,casos
+numero_organos_resecados,nueva,Órganos resecados en bloque,29,29,0,estudios
+anticonceptivos,nueva,Uso de anticonceptivos,29,4,25,casos
+preservacion_fertilidad,nueva,Fertilidad: deseo y preservación,29,10,19,casos
+terapia_dirigida,nueva,Recibió terapia dirigida,29,16,13,casos
+comite_molecular,diccionario,Discusión documentada,28,0,28,casos
+mmr,diccionario,Expresión de proteínas,28,2,26,casos
+perfil_metilacion,nueva,Perfil de metilación,28,2,26,casos
+dosis_biologica_efectiva_gy,diccionario,Dosis biológica efectiva (BED),28,20,8,estudios
+pancitopenia,nueva,Pancitopenia descrita,28,2,26,casos
+satisfaccion_paciente,nueva,Satisfacción o punto de vista del paciente,27,0,27,casos
+destino_alta,nueva,Adónde va el paciente al alta,27,3,24,casos
+aumento_dosis,nueva,Cambio o aumento de la dosis,27,4,23,casos
+lipasa,nueva,Lipasa,26,0,26,casos
+ortesis,nueva,Ortesis o inmovilización,26,0,26,casos
+nutricion_artificial,nueva,Nutrición parenteral o por sonda,26,0,26,casos
+sangre_oculta_heces,nueva,Sangre oculta en heces,26,0,26,casos
+monitorizacion_intraoperatoria,nueva,Vigilancia durante la operación,26,2,24,casos
+amilasa,nueva,Amilasa,25,0,25,casos
+autopsia,nueva,Se hizo autopsia,25,0,25,casos
+dosis_estandar_pct,diccionario,Porcentaje de estándar,25,2,23,casos
+resultado_biopsia,nueva,Resultado de la biopsia,25,6,19,casos
+reconstruccion_vascular,nueva,Reconstrucción o anastomosis vascular,25,7,18,casos
+hba1c,nueva,Hemoglobina glicosilada,25,0,25,casos
+histologia_metastasis,nueva,Histología de la metástasis o recaída,25,4,21,casos
+retorno_actividad,nueva,Vuelta al trabajo o a la vida diaria,24,0,24,casos
+trigliceridos,nueva,Triglicéridos,23,5,18,casos
+il6,nueva,Interleucina 6,23,6,17,casos
+soporte_circulatorio,nueva,"ECMO o vasopresores; cuál, en nivel",23,1,22,casos
+hallazgo_ecografico,nueva,Aspecto en ecografía,23,23,0,estudios
+oligometastasis,diccionario,Enfermedad limitada,22,4,18,casos
+he4,nueva,HE4,22,1,21,casos
+acceso_expandido,diccionario,Programa especial,22,0,22,casos
+tiempo_hasta_diagnostico,nueva,Tiempo hasta el diagnóstico,22,5,17,casos
+consanguinidad_parental,nueva,Padres consanguíneos,22,0,22,casos
+senal_rm,nueva,Señal en resonancia,22,22,0,estudios
+clase_nyha,nueva,Clase funcional NYHA,22,7,15,casos
+hemostasia,nueva,Hemostasia en la operación,22,0,22,casos
+ctdna,diccionario,Resultado y fecha,22,6,16,casos
+embolizacion_preoperatoria,nueva,Embolización antes de operar,22,8,14,casos
+conducta_sexual,nueva,Actividad y conducta sexual,21,1,20,casos
+mortalidad_30_dias,nueva,Muerte en los 30 días siguientes,21,21,0,estudios
+recibe_tratamiento_sistemico,nueva,Recibió tratamiento sistémico,21,20,1,estudios
+ganancia_peso,nueva,Aumento de peso,21,0,21,casos
+exposicion_industrial,diccionario,Sector y duración,20,2,18,casos
+volumen_ptv_cm3,nueva,Volumen planificado de radioterapia (PTV),20,14,6,casos
+alta_voluntaria,nueva,Alta voluntaria o abandono,20,5,15,casos
+dominancia_manual,nueva,Mano dominante,20,1,19,casos
+numero_sitios_metastasicos,nueva,Sitios con metástasis,20,20,0,estudios
+estradiol,nueva,Estradiol,20,2,18,casos
+profundidad_invasion,nueva,Profundidad de la invasión,20,9,11,casos
+colesterol_total,nueva,Colesterol total,20,9,11,casos
+neoplasia_simultanea,nueva,Otro cáncer a la vez que el sarcoma,20,3,17,casos

@@ -1,0 +1,326 @@
+# Uniones de nombres.  oficial | definición si es variable nueva | nombres
+# En los nombres: @texto = detalle que se conserva en «nivel»; [ud] = unidad si el dato no la trae; ? delante = unión dudosa, a validar.
+# Definición que empieza por «TEXTO»: texto libre; por «GRUPO»: porcentaje de un grupo, no dato de un paciente. Se conservan, pero no se proponen como columnas.
+hallazgo_quirurgico | Lo encontrado durante la operación; cuál, en nivel | hallazgo_intraoperatorio hallazgo_operatorio hallazgos_intraoperatorios hallazgos_quirurgicos hallazgo_laparoscopia@laparoscopia hallazgo_toracoscopia@toracoscopia
+hallazgo_endoscopico | Hallazgo de endoscopia (la prueba, en nivel) | hallazgo_endoscopia hallazgo_colonoscopia@colonoscopia hallazgo_broncoscopia@broncoscopia hallazgo_broncoscopico@broncoscopia hallazgo_cistoscopia@cistoscopia endoscopia_digestiva@digestiva colonoscopia@colonoscopia broncoscopia@broncoscopia endoscopia
+hallazgo_ecg | Electrocardiograma | electrocardiograma hallazgo_electrocardiograma hallazgo_electrocardiografico ecg
+aspecto_macroscopico | | hallazgo_macroscopico ?forma_tumoral@forma ?borde_tumoral@borde
+hallazgo_imagen | | ?calcificacion@calcificación patron_realce@realce edema_peritumoral@edema_peritumoral realce_contraste@realce grado_realce@realce
+sintoma_debut | | motivo_consulta sintoma_presentacion presentacion_clinica ?sintoma_clinico
+sintoma | Síntoma sin precisar si es el del debut; cuál, en nivel | sintomas sintoma_asociado sintomas_asociados otros_sintomas sintoma_actual sintoma_previo fiebre@fiebre dolor@dolor dolor_abdominal@dolor_abdominal dolor_toracico@dolor_torácico disnea@disnea fatiga@fatiga diarrea@diarrea perdida_apetito@pérdida_de_apetito hemoptisis@hemoptisis hematuria@hematuria sangrado_vaginal@sangrado_vaginal sintomas_urinarios@urinarios sintoma_urinario@urinarios sintomas_constitucionales@constitucionales sintomas_sistemicos@constitucionales caracteristicas_dolor@dolor caracteristicas_sintoma caracteristica_sintoma tos@tos anorexia@pérdida_de_apetito cefalea@cefalea caracteristica_dolor@dolor nausea@náuseas nauseas_vomitos@náuseas vomito@vómitos dolor_nocturno@dolor_nocturno dolor_local@dolor retencion_urinaria@retención_urinaria hematemesis@hematemesis disminucion_apetito@pérdida_de_apetito apetito@apetito constipacion@estreñimiento sudoracion_nocturna@sudores_nocturnos sudores_nocturnos@sudores_nocturnos ictericia@ictericia sangrado@sangrado
+sintoma_seguimiento | Síntoma después del tratamiento o en la recaída; cuál, en nivel | sintomas_seguimiento sintoma_recurrencia@recaída sintomas_recurrencia@recaída sintoma_recaida@recaída sintoma_evolucion sintoma_progresion@progresión sintoma_postoperatorio@posoperatorio estado_sintomatico evolucion_sintomas evolucion_sintoma progresion_sintomas@progresión empeoramiento_sintomas@empeoramiento asintomatico@asintomático
+sintoma_ausente | Síntoma negado expresamente; cuál, en nivel | sintoma_negativo sintomas_negativos sintoma_negado sintomas_negados sintomas_ausentes
+intensidad_dolor | Escala de dolor (0-10) | vas_dolor dolor_vas vas dolor_nrs
+leucocitos | Recuento de leucocitos | recuento_leucocitos globulos_blancos ?leucocitosis@leucocitosis leucocitos_totales
+hematocrito | Hematocrito (%) |
+eritrocitos | Recuento de eritrocitos | recuento_eritrocitos
+volumen_corpuscular_medio | Volumen corpuscular medio | mcv
+cd4 | Linfocitos CD4 | recuento_cd4 cd4_recuento cd4_basal cd4_nadir@nadir cd4_celulas cd4_celulas_ul cd4_pct@porcentaje
+carga_viral_vih | Carga viral del VIH |
+fibrinogeno | Fibrinógeno |
+d_dimero | Dímero D | d_dimer dimero_d dimer_d
+inr | INR |
+tiempo_protrombina | Tiempo de protrombina | pt
+aptt | Tiempo de tromboplastina parcial | tiempo_tromboplastina_parcial tiempo_tromboplastina_parcial_activado tiempo_tromboplastina_parcial_activada
+potasio | Potasio |
+sodio | Sodio |
+calcio | Calcio sérico | calcio_serico
+glucosa | Glucosa en sangre | glucemia
+urea | Urea |
+nitrogeno_ureico | Nitrógeno ureico (BUN; no es lo mismo que la urea) | bun
+proteinas_totales | Proteínas totales |
+ggt | Gamma-GT | gamma_glutamil_transferasa gamma_glutamil_transpeptidasa
+vsg | Velocidad de sedimentación | velocidad_sedimentacion_globular velocidad_sedimentacion
+ca125 | CA 125 | ca_125
+ca19_9 | CA 19-9 | ca_19_9 ca199
+cea | Antígeno carcinoembrionario | antigeno_carcinoembrionario
+afp | Alfafetoproteína | alfafetoproteina alfa_fetoproteina
+psa | PSA |
+ferritina | Ferritina |
+bilirrubina_directa | Bilirrubina directa |
+troponina | Troponina (tipo en nivel) | troponina_i@I troponina_t@T troponina_i_alta_sensibilidad@I troponina_hs troponina_t_anormal@T troponina_i_ultrasensible@I
+peptido_natriuretico | BNP o NT-proBNP (cuál, en nivel) | bnp@BNP nt_probnp@NT-proBNP nt_pro_bnp@NT-proBNP pro_bnp@proBNP nt_probnp_anormal@NT-proBNP ntprobnp@NT-proBNP probnp@proBNP bnp_anormal@BNP bnp_elevado@BNP
+neutrofilos_pct | Neutrófilos en % | neutrofilos_porcentaje porcentaje_neutrofilos
+linfocitos_pct | Linfocitos en % | linfocitos_porcentaje
+otra_analitica | | monocitos_pct@monocitos_% marcadores_tumorales@marcadores_tumorales marcador_tumoral@marcadores_tumorales funcion_renal@función_renal funcion_hepatica@función_hepática citometria_flujo@citometría magnesio@magnesio
+anemia | Anemia diagnosticada o descrita | anemia_ferropenica@ferropénica
+trombocitopenia | Trombocitopenia descrita |
+frecuencia_cardiaca | Frecuencia cardíaca | pulso frecuencia_cardiaca_lpm[lpm]
+presion_arterial | Tensión arterial | presion_arterial_sistolica@sistólica presion_arterial_diastolica@diastólica presion_arterial_mmhg presion_sistolica@sistólica presion_diastolica@diastólica presion_arterial_media@media
+frecuencia_respiratoria | Frecuencia respiratoria |
+saturacion_oxigeno | Saturación de oxígeno |
+temperatura | Temperatura corporal | temperatura_corporal temperatura_c
+perdida_peso | Pérdida de peso en cantidad o sí/no | perdida_peso_kg[kg] ?cambio_peso perdida_de_peso duracion_perdida_peso@duración
+hallazgo_exploracion | | estado_general@estado_general signos_vitales@signos_vitales linfadenopatia@adenopatías agudeza_visual@agudeza_visual
+estancia_hospitalaria | Duración del ingreso | duracion_hospitalizacion duracion_hospitalizacion_dias[días] estancia_hospitalaria_dias[días] dias_hospitalizacion[días] estancia_postoperatoria@posoperatoria estancia_postoperatoria_dias[días]@posoperatoria estancia_hospitalaria_postoperatoria@posoperatoria ?dia_alta_postoperatorio@día_de_alta_posoperatorio ?dia_alta_postoperatoria@día_de_alta_posoperatorio ?dia_alta@día_de_alta ?tiempo_hasta_alta tiempo_hospitalizacion duracion_ingreso
+alta_hospitalaria | TEXTO: alta sin duración | estado_al_alta
+ingreso_uci | Paso por la UCI o días en ella | estancia_uci estancia_uci_dias[días] duracion_uci_dias[días]
+hospitalizacion | | ingreso_hospitalario motivo_ingreso
+transfusion | Transfusión; qué producto o cuándo, en nivel | transfusion_sanguinea transfusion_sangre transfusion_eritrocitos@hematíes transfusion_hematies@hematíes transfusion_plaquetas@plaquetas transfusion_intraoperatoria@intraoperatoria transfusion_hemoderivados transfusiones_sanguineas
+perdida_sanguinea | Sangrado durante la operación | perdida_sanguinea_ml[mL] sangrado_intraoperatorio sangrado_intraoperatorio_ml[mL] perdida_sanguinea_intraoperatoria perdida_sanguinea_intraoperatoria_ml[mL] perdida_sanguinea_estimada perdida_sanguinea_estimada_ml[mL] sangrado_quirurgico hemorragia_intraoperatoria sangrado_estimado sangrado_estimado_ml[mL] sangrado_quirurgico_ml[mL] sangrado_operatorio_ml[mL]
+duracion_cirugia | Duración de la operación | tiempo_operatorio duracion_cirugia_min[min] tiempo_operatorio_min[min] tiempo_quirurgico tiempo_quirurgico_min[min] tiempo_cirugia tiempo_cirugia_min[min] duracion_cirugia_h[h] duracion_cirugia_horas[h]
+abordaje_quirurgico | Vía de abordaje | via_quirurgica incision_quirurgica@incisión longitud_incision_cm[cm]@longitud_incisión posicion_quirurgica@posición via_cirugia acceso_quirurgico posicion_paciente@posición
+tipo_cirugia | | ?tecnica_quirurgica procedimiento_quirurgico ?extension_reseccion@extensión amputacion@amputación detalle_cirugia detalle_quirurgico
+linfadenectomia | Extirpación de ganglios | linfadenectomia_pelvica@pélvica linfadenectomia_axilar@axilar linfadenectomia_retroperitoneal@retroperitoneal ganglios_resecados@número
+numero_organos_resecados | Órganos resecados en bloque | numero_resecciones_combinadas
+numero_cirugias | Número de operaciones | numero_cirugias_previas@previas numero_operaciones
+embolizacion_preoperatoria | Embolización antes de operar |
+cierre_herida | Cierre de la herida | cierre_quirurgico
+drenaje | Drenaje (tipo en nivel) | drenaje_quirurgico@quirúrgico drenaje_pleural@pleural drenaje_toracico@torácico drenaje_pericardico@pericárdico retirada_drenaje@retirada pericardiocentesis@pericárdico paracentesis@ascitis toracocentesis@pleural toracentesis@pleural retirada_drenajes@retirada retirada_drenaje_toracico@retirada volumen_drenado_ml[mL]@volumen drenaje_postoperatorio@posoperatorio
+anestesia | Tipo de anestesia | tipo_anestesia anestesia_general@general
+asa | Clasificación ASA | asa_score clasificacion_asa puntuacion_asa
+soporte_respiratorio | Oxígeno, intubación o ventilación; cuál, en nivel | oxigenoterapia@oxígeno ventilacion_mecanica@ventilación intubacion@intubación extubacion@extubación traqueostomia@traqueostomía soporte_ventilatorio@ventilación intubacion_endotraqueal@intubación
+tipo_reconstruccion | | tamano_defecto_cm[cm]@tamaño_del_defecto defecto_quirurgico_cm[cm]@tamaño_del_defecto
+indicacion_cirugia | Por qué se operó | motivo_cirugia indicacion_quirurgica objetivo_cirugia@objetivo
+complicaciones_cirugia | | ?complicacion_intraoperatoria@intraoperatoria ?tipo_complicacion ?complicacion_procedimiento@de_un_procedimiento ?complicaciones_procedimiento@de_un_procedimiento complicacion_postoperatoria
+complicacion | Complicación sin causa precisada; cuál, en nivel | complicacion_clinica sepsis@sepsis infeccion@infección infeccion_urinaria@infección_urinaria embolia_pulmonar@embolia_pulmonar trombosis_venosa_profunda@trombosis_venosa lesion_renal_aguda@fallo_renal_agudo inestabilidad_hemodinamica@inestabilidad coagulopatia@coagulopatía evento_clinico deterioro_clinico@deterioro insuficiencia_renal_aguda@fallo_renal_agudo infeccion_sitio_quirurgico@infección_quirúrgica insuficiencia_respiratoria@insuficiencia_respiratoria coagulacion_intravascular_diseminada@coagulopatía fallo_multiorganico@fallo_multiorgánico infeccion_herida@infección_herida infeccion_postoperatoria@infección infeccion_bacteriana@infección infeccion_covid19@COVID-19 shock_septico@shock_séptico trombosis_venosa@trombosis_venosa neumonia@neumonía neumotorax@neumotórax paro_cardiaco@paro_cardíaco taponamiento_cardiaco@taponamiento obstruccion_intestinal@obstrucción_intestinal oliguria@oliguria sindrome_lysis_tumoral@lisis_tumoral hemorragia_gastrointestinal@hemorragia_digestiva complicaciones complicacion_tumoral dehiscencia_herida@dehiscencia
+tratamiento_complicacion | Manejo de una complicación | manejo_complicacion
+rehabilitacion | Rehabilitación o fisioterapia | fisioterapia@fisioterapia movilizacion_postoperatoria@movilización inmovilizacion_postoperatoria@inmovilización rehabilitacion_postoperatoria rehabilitacion_fisica carga_peso@carga_de_peso
+recuperacion_funcional | Función recuperada | deambulacion@deambulación rango_movimiento_articular@movilidad limitacion_funcional@limitación resultado_funcional rango_movimiento@movilidad movilidad@movilidad rango_movimiento_rodilla@rodilla
+evolucion_postoperatoria | TEXTO: curso posoperatorio | recuperacion_postoperatoria estado_postoperatorio curso_postoperatorio cuidados_postoperatorios manejo_postoperatorio alta_postoperatoria evolucion_herida cuidado_herida retirada_suturas
+evolucion_clinica | TEXTO: evolución contada sin dato concreto | evolucion estado_clinico manejo curso_clinico
+dosis_por_fraccion_gy | Dosis de radioterapia por fracción | dosis_por_fraccion dosis_fraccion dosis_fraccion_gy dosis_por_fraccion_cgy[cGy]
+tratamiento_adyuvante | Tratamiento tras la cirugía; cuál, en nivel | terapia_adyuvante
+tratamiento_neoadyuvante | Tratamiento antes de la cirugía; cuál, en nivel | terapia_neoadyuvante
+contexto_quimioterapia | | quimioterapia_adyuvante@adyuvante quimioterapia_neoadyuvante@neoadyuvante ?quimioterapia_preoperatoria@neoadyuvante ?quimioterapia_postoperatoria@adyuvante
+indicacion_rt | | radioterapia_adyuvante@adyuvante radioterapia_neoadyuvante@neoadyuvante radioterapia_preoperatoria@preoperatoria radioterapia_postoperatoria@posoperatoria
+tratamiento_previo | Tratamiento previo del sarcoma; cuál, en nivel | tratamiento_sistemico_previo@sistémico terapia_sistemica_previa@sistémico quimioterapia_previa@quimioterapia tratamiento_hormonal_previo@hormonal procedimiento_previo@procedimiento inmunoterapia_previa@inmunoterapia terapia_hormonal_previa@hormonal radioterapia_previa@radioterapia esquema_quimioterapia_previa@quimioterapia
+lineas_previas | Número de líneas previas | lineas_previas_sistemicas numero_lineas_previas lineas_quimioterapia_previas lineas_terapia_previas numero_regimenes_quimioterapia_previos numero_regimenes_previos numero_terapias_sistemicas_previas numero_quimioterapias_previas lineas_previas_tratamiento numero_terapias_previas numero_tratamientos_previos lineas_quimioterapia_previa
+respuesta_tratamiento_previo | Respuesta a la línea anterior |
+respuesta_evaluacion | | respuesta_tratamiento respuesta_tumoral respuesta respuesta_quimioterapia@quimioterapia respuesta_radiologica@radiológica respuesta_radioterapia@radioterapia respuesta_metabolica@metabólica
+tasa_respuesta_objetiva | GRUPO: porcentaje de respuesta objetiva en un grupo | respuesta_objetiva
+tasa_control_enfermedad | GRUPO: porcentaje de control en un grupo | tasa_beneficio_clinico@beneficio_clínico beneficio_clinico@beneficio_clínico
+respuesta_sintomatica | | ?respuesta_clinica
+necrosis_postratamiento | | ?respuesta_histologica@respuesta_histológica ?respuesta_patologica@respuesta_histológica ?respuesta_histologica_quimioterapia@respuesta_histológica ?respuesta_histopatologica@respuesta_histológica ?respuesta_patologica_completa@respuesta_completa grado_huvos@Huvos ?grado_regresion_salzer_kuntschik@Salzer-Kuntschik
+necrosis_sin_precisar | Necrosis sin decir si es antes o después del tratamiento | necrosis_tumoral necrosis
+rechazo_tratamiento | El paciente rechaza un tratamiento; cuál, en nivel | rechazo_cirugia@cirugía rechazo_tratamiento_adyuvante@adyuvante rechazo_procedimiento@procedimiento motivo_rechazo_tratamiento@motivo preferencia_paciente@preferencia decision_tratamiento@decisión
+motivo_no_recibir | Por qué no se dio un tratamiento concreto; cuál, en nivel | motivo_no_quimioterapia@quimioterapia motivo_no_cirugia@cirugía motivo_no_radioterapia@radioterapia motivo_no_adyuvancia@adyuvancia
+tolerancia_tratamiento | Tolerancia al tratamiento | adherencia_tratamiento@adherencia tolerabilidad_tratamiento adherencia_seguimiento@adherencia_al_seguimiento
+tipo_toxicidad | | evento_adverso eventos_adversos toxicidad complicaciones_tratamiento complicaciones_radioterapia@radioterapia type_toxicidad efectos_adversos neutropenia_febril@neutropenia_febril complicacion_radioterapia@radioterapia grado_toxicidad@grado
+cuidados_paliativos_exclusivos | | ?cuidados_paliativos
+tratamiento_soporte | Tratamiento de soporte; cuál, en nivel | tratamiento_sintomatico@sintomático tratamiento_analgesico@analgesia analgesia@analgesia soporte_nutricional@nutrición fluidoterapia@fluidos ?tratamiento_conservador@conservador ?manejo_conservador@conservador hemodialisis@diálisis dialisis@diálisis plasmaferesis@plasmaféresis terapia_reemplazo_renal@diálisis tratamiento_antiinflamatorio@antiinflamatorio
+tratamiento_antibiotico | Antibióticos | antibioticos tratamiento_antibiotico_previo@previo profilaxis_antibiotica@profilaxis tratamiento_antimicrobiano tratamiento_antituberculoso@antituberculoso antibiotico tratamiento_antifungico@antifúngico tratamiento_empirico@empírico tratamiento_infeccion
+tratamiento_anticoagulante | Anticoagulación | anticoagulacion
+medicacion_habitual | Medicación de base | medicacion_previa medicacion_concomitante tratamiento_antihipertensivo@antihipertensivo tratamiento_diabetes@diabetes terapia_hormonal_sustitutiva@hormonal medicacion_actual tratamiento_antidiabetico@diabetes medicacion_cronica antecedentes_farmacologicos tratamiento_diuretico@diurético
+recibe_inmunoterapia | Recibió inmunoterapia | inmunoterapia
+recibe_hormonoterapia | Recibió tratamiento hormonal | tratamiento_hormonal terapia_hormonal
+intervalo_entre_ciclos | Días entre ciclos | frecuencia_administracion intervalo_administracion duracion_ciclo frecuencia_tratamiento
+via_administracion | Vía de administración |
+tratamiento_sin_precisar | TEXTO: tratamiento sin clase ni momento | tratamiento tratamiento_inicial tratamiento_primario modalidad_tratamiento tratamiento_oncologico tratamiento_sistemico tratamiento_medico tratamiento_realizado tratamiento_adicional tratamiento_posterior tratamiento_postoperatorio manejo_inicial protocolo_tratamiento combinacion_tratamiento dosis dosis_administrada dosis_ajustada tratamiento_local tratamiento_principal tratamiento_concomitante tratamiento_preoperatorio tratamiento_administrado tratamiento_recibido tipo_tratamiento tratamiento_multimodal secuencia_tratamiento
+plan_tratamiento | TEXTO: tratamiento previsto, sin constancia de que se diera | tratamiento_planificado tratamiento_recomendado recomendacion_tratamiento plan_terapeutico procedimiento_planificado radioterapia_planificada quimioterapia_planificada tratamiento_propuesto plan_cirugia tratamiento_considerado tratamiento_ofrecido decision_terapeutica
+tratamiento_recurrencia | Tratamiento de la recaída | tratamiento_recaida
+plan_seguimiento | TEXTO: pauta de revisiones | seguimiento_planificado intervalo_seguimiento frecuencia_seguimiento protocolo_seguimiento esquema_seguimiento seguimiento_imagen monitorizacion seguimiento_activo seguimiento_programado seguimiento_recomendado seguimiento_intervalo seguimiento_protocolo seguimiento_regular seguimiento_radiologico recomendacion_seguimiento
+duracion_seguimiento | Tiempo de seguimiento | tiempo_seguimiento seguimiento_meses[meses] seguimiento_mediano ?seguimiento ?seguimiento_clinico ?seguimiento_oncologico
+diagnostico_presuntivo | Diagnóstico sospechado antes del definitivo | sospecha_diagnostica diagnostico_provisional diagnostico_sospecha impresion_diagnostica impresion_diagnostica_inicial sospecha_diagnostica_inicial diagnostico_clinico diagnostico_clinico_inicial impresion_clinica diagnostico_preoperatorio@preoperatorio diagnostico_diferencial@diferencial diagnostico_diferencial_inicial@diferencial diagnostico_intraoperatorio@intraoperatorio sospecha_clinica diagnostico_probable diagnostico_inicial_presuntivo diagnostico_prequirurgico@preoperatorio diagnostico_radiologico_inicial@radiológico diagnostico_trabajo sospecha_malignidad@malignidad
+histologia_inicial | | ?diagnostico_inicial ?diagnostico_previo
+procedimiento_diagnostico | Prueba o biopsia para el diagnóstico | biopsia tipo_biopsia biopsia_realizada biopsia_preoperatoria@preoperatoria metodo_diagnostico biopsia_percutanea@percutánea procedimiento_biopsia biopsia_previa@previa biopsia_medula_osea@médula_ósea tecnica_biopsia biopsia_incisional@incisional biopsia_diagnostica biopsia_pulmonar@pulmón biopsia_hepatica@hígado biopsia_intraoperatoria@intraoperatoria biopsia_endoscopica@endoscópica biopsia_guiada_tc@guiada_por_TC calibre_aguja@aguja
+resultado_biopsia | Resultado de la biopsia |
+prueba_no_realizada | TEXTO: prueba que no se hizo; cuál, en nivel | estudio_no_realizado procedimiento_no_realizado motivo_no_biopsia@biopsia
+comite_multidisciplinar | Caso discutido en comité | comite_multidisciplinario comite_tumoral discusion_multidisciplinaria discusion_multidisciplinar decision_multidisciplinar evaluacion_multidisciplinar evaluacion_multidisciplinaria comite_tumoral_multidisciplinario equipo_multidisciplinario decision_multidisciplinaria
+derivacion | Derivación a otro centro o servicio | derivacion_oncologia@oncología
+amplificacion_genica | Amplificación; el gen, en nivel | amplificacion_mdm2@MDM2 mdm2_amplificacion@MDM2 fish_mdm2@MDM2
+reordenamiento_genico | Rotura o reordenamiento por FISH; el gen, en nivel (no prueba la pareja de fusión) | reordenamiento_ewsr1@EWSR1
+resultado_fish | Resultado de FISH | fish fish_realizado fish_ewsr1@EWSR1
+estudio_molecular | Se hizo estudio molecular y resultado general | prueba_molecular resultado_molecular tecnica_molecular estudio_genetico prueba_genetica prueba_genetica_realizada estudio_molecular_realizado estudios_moleculares confirmacion_molecular perfil_molecular hallazgo_genetico
+cariotipo | Cariotipo |
+eber | EBER (virus de Epstein-Barr) | eber_ish
+suvmax | Captación máxima en PET | suv_max suv_maximo suvmax_primario suvmax_tumor
+adc | Coeficiente de difusión en RM | adc_medio@medio adc_minimo@mínimo adc_media@medio
+tamano_radiologico_cm | | tamano_radiologico_mm[mm] dimensiones_radiologicas_cm[cm]
+tamano_cm | | tamano_mm[mm] tamano_tumoral_mm[mm] tamano_tumoral_cm[cm] ?tamano_clinico_cm[cm]@clínico ?tamano_intraoperatorio_cm[cm]@intraoperatorio ?tamano_exploracion_cm[cm]@clínico tamano_lesion_mm[mm] dimensiones_tumor_cm[cm]
+tamano_patologico_cm | | tamano_patologico_mm[mm] ?tamano_especimen_cm[cm]@pieza_completa ?dimensiones_especimen_cm[cm]@pieza_completa ?dimensiones_pieza_quirurgica@pieza_completa ?dimensiones_pieza_quirurgica_cm[cm]@pieza_completa ?tamano_pieza_quirurgica_cm[cm]@pieza_completa
+peso_tumor | Peso del tumor o de la pieza | peso_tumor_g[g] peso_tumor_kg[kg] peso_tumoral_g[g] peso_tumoral_kg[kg] ?peso_especimen_g[g]@pieza_completa ?peso_especimen@pieza_completa peso_tumoral ?peso_especimen_kg[kg]@pieza_completa ?peso_pieza_quirurgica_g[g]@pieza_completa
+crecimiento_tumoral | Crecimiento del tumor | evolucion_tumor evolucion_tumoral evolucion_lesion crecimiento_tumoral_rapido@rápido crecimiento_rapido@rápido crecimiento_masa crecimiento_lesion cambio_tamano_tumoral@cambio
+margenes | | margen_quirurgico margen_tumoral margen_reseccion ?enfermedad_residual@residuo
+margen_minimo_mm | | margen_minimo_cm[cm] margen_quirurgico_cm[cm] margen_quirurgico_mm[mm] distancia_margen_cm[cm] margen_reseccion_cm[cm]
+invasion_vascular | | ?invasion_linfatica@linfática
+invasion_local | Invasión de estructuras vecinas; cuál, en nivel | invasion_estructuras_adyacentes invasion_osea@hueso invasion_muscular@músculo invasion_organos_adyacentes@órganos invasion_capsular@cápsula invasion_organo_adyacente@órganos invasion_organos_vecinos@órganos invasion_neurovascular@neurovascular extension_local infiltracion_local afectacion_neurovascular@neurovascular invasion_pleural@pleura adherencia_tumoral@adherencia
+invasion_miometrial | Invasión del miometrio | invasion_miometrio profundidad_invasion_miometrio@profundidad profundidad_invasion_miometrial@profundidad
+hemorragia_tumoral | Hemorragia dentro del tumor | hemorragia_intratumoral ?hemorragia sangrado_tumoral sangrado_lesion
+fractura_patologica | Fractura por el tumor |
+derrame_ascitis | Derrame pleural, pericárdico o ascitis; cuál, en nivel | derrame_pleural@pleural derrame_pericardico@pericárdico ascitis@ascitis
+extension_diagnostico | | ?extension_tumoral
+localizacion_principal | | ?origen_tumoral
+histologia_definitiva | | tipo_tumoral tipo_sarcoma tipo_tumor diagnostico_final
+comportamiento_tumoral | Benigno, intermedio o maligno | comportamiento_biologico
+sobrecrecimiento_sarcomatoso | Sobrecrecimiento sarcomatoso | sobrecrecimiento_estromal
+grupo_riesgo | | grupo_irs@IRS grupo_clinico_irs@IRS
+morcelacion | Morcelación del tumor |
+metastasis | Metástasis sin decir si son del debut o posteriores |
+numero_sitios_metastasicos | Sitios con metástasis | numero_sitios_metastasis
+localizacion_recaida | Dónde recae | localizacion_recurrencia patron_recurrencia@patrón patron_recaida@patrón sitio_recaida tipo_recurrencia@tipo
+recaida | | ?recurrencia
+progresion | Progresión de la enfermedad (sí/no) | progresion_enfermedad progresion_tumoral
+control_local | Control local |
+tiempo_hasta_recaida | Tiempo hasta la recaída | tiempo_recaida tiempo_recurrencia tiempo_hasta_recurrencia intervalo_recurrencia intervalo_recaida ?intervalo_libre_enfermedad@libre_de_enfermedad tiempo_hasta_recaida_local@local tiempo_recaida_local@local tiempo_recaida_local_meses[meses]@local
+tiempo_hasta_metastasis | Tiempo hasta la metástasis | tiempo_metastasis tiempo_metastasis_meses[meses]
+tiempo_hasta_cirugia | Tiempo hasta operar | intervalo_diagnostico_cirugia intervalo_hasta_cirugia tiempo_hasta_cirugia_dias[días] duracion_hasta_cirugia dias_diagnostico_cirugia[días] tiempo_diagnostico_cirugia_dias[días] tiempo_diagnostico_cirugia tiempo_a_cirugia intervalo_diagnostico_cirugia_dias[días] dias_hasta_cirugia[días]
+tiempo_desde_diagnostico | Tiempo transcurrido desde el diagnóstico | tiempo_desde_diagnostico_meses[meses]
+estado_enfermedad | | estado_final residuo_tumoral@residuo
+mortalidad_30_dias | Muerte en los 30 días siguientes |
+autopsia | Se hizo autopsia |
+fecha_evento | TEXTO: fechas sueltas; sirven para ordenar la historia | fecha_cirugia@cirugía fecha_ingreso@ingreso fecha_inicio_tratamiento@inicio_tratamiento fecha_presentacion@presentación fecha_fallecimiento@fallecimiento fecha_alta@alta fecha_ultimo_seguimiento@último_seguimiento fecha_inicio_sintomas@inicio_síntomas fecha_tratamiento@tratamiento fecha_diagnostico@diagnóstico ano_cirugia@cirugía ano_inicio_sintomas@inicio_síntomas inicio_radioterapia@inicio_radioterapia inicio_quimioterapia@inicio_quimioterapia inicio_sintomas@inicio_síntomas
+procedimiento | TEXTO: procedimiento sin precisar | acceso_vascular@acceso_vascular acceso_venoso@acceso_vascular stent_ureteral@stent_ureteral procedimiento_urologico@urológico
+antecedentes_obstetricos | Embarazos, partos y paridad; cuál, en nivel | paridad@paridad gestaciones@gestaciones partos@partos numero_hijos@hijos tipo_parto@tipo_de_parto via_parto@tipo_de_parto gravidez@gestaciones historia_obstetrica parto@partos nuliparidad@paridad gestaciones_paridad abortos@abortos partos_vaginales@partos
+embarazo | Embarazo en curso o edad gestacional | edad_gestacional@semanas edad_gestacional_semanas[semanas]@semanas curso_embarazo@curso edad_gestacional_diagnostico@semanas semanas_gestacion@semanas complicacion_embarazo@complicación
+edad_menarquia | Edad de la primera regla | menarquia menarquia_edad
+peso_nacimiento | Peso al nacer | peso_nacimiento_g[g]
+traumatismo_previo | Golpe o traumatismo previo en la zona | trauma_previo antecedente_traumatico
+antecedentes_medicos | | ?comorbilidad ?comorbilidades ?obesidad@obesidad ?dislipidemia@dislipidemia ?fibrilacion_auricular@fibrilación_auricular ?insuficiencia_cardiaca@insuficiencia_cardíaca ?hipotiroidismo@hipotiroidismo ?hiperlipidemia@dislipidemia ?arritmia@arritmia
+alergias | Alergias | alergia alergias_medicamentosas@fármacos alergia_medicamentosa@fármacos
+consumo_drogas | Consumo de drogas | consumo_drogas_ilicitas consumo_drogas_recreativas uso_drogas_intravenosas@intravenosas drogas_ilicitas consumo_cannabis@cannabis consumo_cocaina@cocaína consumo_marihuana@cannabis uso_marihuana@cannabis abuso_drogas consumo_drogas_intravenosas@intravenosas drogas_iv@intravenosas uso_drogas_iv@intravenosas uso_drogas_inyectadas@intravenosas consumo_drogas_inyectadas@intravenosas drogas_ilegales abuso_drogas_ilicitas consumo_otras_drogas uso_de_drogas_intravenosas@intravenosas adiccion_drogas consumo_sustancias
+consumo_alcohol | | abuso_alcohol@abuso
+exposicion_ocupacional | Exposición en el trabajo | exposicion_asbesto@amianto exposicion_amianto@amianto
+sindrome_paraneoplasico | Síndrome paraneoplásico; cuál, en nivel | sindrome_doege_potter@Doege-Potter ?hipoglucemia@hipoglucemia ?tratamiento_hipoglucemia@tratamiento diagnostico_paraneoplasico vasculitis_paraneoplasica@vasculitis penfigo_paraneoplasico@pénfigo sindrome_paraneoplasico_inflamatorio@inflamatorio hipoglucemia_no_insulinica_paraneoplasica@hipoglucemia anomalias_hematologicas_paraneoplasicas@hematológico
+sindrome_kasabach_merritt | Fenómeno de Kasabach-Merritt | kasabach_merritt fenomeno_kasabach_merritt
+puntuacion_funcional | | ?estado_funcional karnofsky@Karnofsky kps@Karnofsky indice_karnofsky@Karnofsky estado_funcional_who@OMS estado_funcional_general
+ecog_seguimiento | ECOG posterior al basal | ?ecog_otro_momento
+calidad_vida | Escala de calidad de vida | calidad_de_vida
+superficie_corporal | Superficie corporal (m²) | superficie_corporal_m2[m²]
+pais_origen | País o nacionalidad | nacionalidad origen_geografico pais_residencia@residencia procedencia region_geografica@región pais
+nivel_educativo | Estudios |
+nivel_socioeconomico | Nivel socioeconómico | nivel_ingresos@ingresos ingreso_hogar_mediano@ingresos
+profesion | | situacion_laboral@situación_laboral
+clase_nyha | Clase funcional NYHA | clase_funcional_nyha
+bilirrubina | | bilirrubina_total
+dosis_total_gy | | dosis_total_cgy[cGy]
+trasplante_progenitores | Trasplante de células madre o médula | trasplante_hematopoyetico trasplante_celulas_madre trasplante_autologo@autólogo trasplante_medula_osea@médula
+puntos_fnclcc | Puntos que forman el grado FNCLCC (no son el grado ni el recuento de mitosis); cuál, en nivel | puntuacion_mitotica_fnclcc@mitosis puntuacion_necrosis_fnclcc@necrosis puntuacion_total_fnclcc@total puntuacion_necrosis@necrosis
+retrasos | | ?retraso_tratamiento@tratamiento ?retraso_quimioterapia@quimioterapia ?retraso_radioterapia@radioterapia ?retraso_rt@radioterapia
+filtrado_glomerular | | ?aclaramiento_creatinina@aclaramiento_de_creatinina ?aclaramiento_creatinina_basal@aclaramiento_de_creatinina
+indice_charlson | | comorbilidad_charlson comorbilidad_cci
+cloro | Cloro |
+acido_urico | Ácido úrico |
+fosforo | Fósforo | fosforo_serico
+procalcitonina | Procalcitonina |
+lactato | Lactato | acido_lactico
+tsh | TSH |
+il6 | Interleucina 6 |
+igf1 | IGF-1 |
+insulina | Insulina |
+peptido_c | Péptido C |
+trigliceridos | Triglicéridos |
+colesterol_total | Colesterol total | hipercolesterolemia@hipercolesterolemia
+amilasa | Amilasa |
+beta_hcg | Beta-hCG | hcg
+bicarbonato | Bicarbonato |
+ph | pH de la sangre | ph_arterial
+pao2 | Presión arterial de oxígeno | po2
+eosinofilos | Eosinófilos | eosinofilos_pct[%]
+acth | ACTH |
+cortisol | Cortisol |
+estradiol | Estradiol |
+lipasa | Lipasa |
+hemoglobina_corpuscular_media | Hemoglobina corpuscular media | mch
+sangre_oculta_heces | Sangre oculta en heces |
+paco2 | Presión arterial de CO2 | pco2
+enolasa_neuronal | Enolasa neuronal específica (NSE) | nse
+hba1c | Hemoglobina glicosilada |
+antigeno_scc | Antígeno de carcinoma escamoso (SCC) |
+he4 | HE4 |
+igf2 | IGF-2 |
+anticuerpos_antinucleares | Anticuerpos antinucleares (ANA) | ana
+pancitopenia | Pancitopenia descrita | pancytopenia
+hepatitis_b | Hepatitis B (serología o antecedente) | hbsag serologia_hepatitis_b
+hepatitis_c | Hepatitis C (serología o antecedente) | serologia_hepatitis_c
+hallazgo_clinico | TEXTO: hallazgo clínico sin clase | hallazgo_procedimiento hallazgo_seguimiento
+orientacion_sexual | Orientación sexual | hombres_que_tienen_sexo_con_hombres@HSH
+conducta_sexual | Actividad y conducta sexual | actividad_sexual
+satisfaccion_paciente | Satisfacción o punto de vista del paciente | perspectiva_paciente@opinión
+dominancia_manual | Mano dominante |
+consanguinidad_parental | Padres consanguíneos | consanguinidad consanguinidad_padres consanguinidad_familiar
+cultivo | Cultivo o germen aislado; cuál, en nivel | microorganismo_aislado@germen cultivos cultivo_microbiologico hemocultivo@sangre cultivo_sangre@sangre hallazgo_microbiologico prueba_microbiologica
+circulacion_extracorporea | Circulación extracorpórea y pinzamiento; tiempos, en nivel | tiempo_circulacion_extracorporea@tiempo tiempo_circulacion_extracorporea_min[min]@tiempo tiempo_pinza_aortica@pinzamiento_aórtico tiempo_pinza_aortica_min[min]@pinzamiento_aórtico
+soporte_circulatorio | ECMO o vasopresores; cuál, en nivel | ecmo@ECMO soporte_ecmo@ECMO vasopresores@vasopresores
+patron_menstrual | Regla y sus alteraciones | ciclo_menstrual menstruacion dismenorrea@dismenorrea
+hemostasia | Hemostasia en la operación | tratamiento_hemostatico
+volumen_ptv_cm3 | Volumen planificado de radioterapia (PTV) | volumen_ptv_cc[cc]
+margen_ptv_mm | Margen añadido al volumen de radioterapia |
+citologia | Citología; de qué líquido o sitio, en nivel | hallazgo_citologico resultado_citologia diagnostico_citologico citologia_liquido_pleural@líquido_pleural citologia_liquido_pericardico@líquido_pericárdico citologia_liquido_ascitico@ascitis citologia_lavado_peritoneal@lavado_peritoneal citologia_cervical@cérvix
+tamano_metastasis_cm | Tamaño de las metástasis |
+tamano_recaida_cm | Tamaño de la recaída | tamano_recurrencia_cm[cm]
+vacunacion | Vacunación |
+child_pugh | Clasificación de Child-Pugh |
+estructuras_preservadas | Lo que se conserva en la operación | preservacion_nervio_facial@nervio_facial preservacion_estructuras nervios_preservados@nervio nervio_preservado@nervio organo_preservado@órgano nervio_obturador_preservado@nervio preservacion_nerviosa@nervio preservacion_nervios@nervio preservacion_nervio_lingual@nervio preservacion_estructuras_vasculares@vasos preservacion_capsula@cápsula preservacion_ocular@ojo preservacion_miembro@miembro
+estructuras_resecadas | Órganos o estructuras resecados | organo_resecado@órgano organos_resecados@órgano reseccion_multivisceral@multivisceral reseccion_vascular@vascular reseccion_osea@hueso
+tamano_muestra_cm | Tamaño de la muestra de biopsia |
+patron_crecimiento | Patrón de crecimiento del tumor |
+antecedentes_perinatales | Nacimiento: semanas, Apgar y problemas | edad_gestacional_nacimiento@semanas apgar@Apgar edad_gestacional_parto@semanas orden_nacimiento@orden
+expresion_genica | Expresión de genes |
+terapia_dirigida | Recibió terapia dirigida | recibe_terapia_dirigida terapia_dirigida_previa@previa
+recibe_tratamiento_sistemico | Recibió tratamiento sistémico | recibe_terapia_sistemica
+tiempo_desde_diagnostico_vih | Tiempo con infección por VIH |
+histologia_metastasis | Histología de la metástasis o recaída | histologia_recurrencia@recaída histologia_recaida@recaída histologia_metastasica
+numero_recaidas | Número de recaídas | numero_recurrencias numero_recurrencias_previas@previas numero_recaidas_previas@previas numero_recurrencia numero_recaidas_locales@locales numero_recurrencias_locales@locales
+estado_seguimiento | TEXTO: estado en la última revisión | estado_ultimo_seguimiento estado_clinico_seguimiento estado_clinico_final desenlace_clinico resultado_clinico resultado_oncologico resultado_tratamiento desenlace resultado_cirugia
+asesoramiento_genetico | Consejo genético | consejo_genetico
+perfil_metilacion | Perfil de metilación | plataforma_metilacion@plataforma clasificacion_metilacion clasificacion_metilacion_adn perfil_metilacion_dna clasificador_metilacion clase_metilacion_patologia analisis_metilacion_epic analisis_metilacion_adn estudio_metilacion perfilacion_metilacion clase_metilacion_nanodx
+estado_nutricional | Estado nutricional | desnutricion@desnutrición caquexia@caquexia hipoalbuminemia@hipoalbuminemia
+hallazgo_ecografico | Aspecto en ecografía | ecogenicidad@ecogenicidad vascularidad@vascularización patron_ecografico morfologia_ecografica ecogenicidad_us@ecogenicidad margen_ecografico@margen nivel_ecogenicidad@ecogenicidad ecogenicidad_lesion_ecografia@ecogenicidad
+senal_rm | Señal en resonancia | senal_t1@T1 senal_t1wi@T1 senal_t2@T2 senal_t2wi@T2 heterogeneidad_t2@T2
+tlg | Glucólisis tumoral total en PET |
+numero_tumores | Número de tumores |
+tiempo_desde_cirugia | Tiempo transcurrido desde la operación |
+linfedema | Linfedema sin precisar si es previo |
+alteracion_citogenetica | Alteración cromosómica o translocación | alteracion_cromosomica translocacion_cromosomica@translocación translocacion_genica@translocación translocacion@translocación alteracion_citogenetica_detectada
+firma_mutacional | Firma mutacional |
+subtipo_molecular | Subtipo molecular |
+edad_menopausia | Edad de la menopausia |
+celularidad | Celularidad del tumor al microscopio | hipercelularidad@alta densidad_celular celularidad_histologica celularidad_estromal@estroma hipercelularidad_estromal@estroma alta_celularidad@alta
+profundidad_invasion | Profundidad de la invasión | profundidad_invasion_mm[mm] profundidad_invasion_estromal_mm[mm]@estroma profundidad_invasion_histologica profundidad_infiltracion_histologica profundidad_infiltracion_rm@RM profundidad_invasion_estromal@estroma
+trombo_tumoral | Trombo tumoral |
+estado_hemodinamico | Estabilidad hemodinámica | hipotension@hipotensión estabilidad_hemodinamica@estabilidad shock_hipovolemico@shock_hipovolémico shock_hemorragico@shock_hemorrágico shock@shock hipotension_refractaria@hipotensión hipotension_intraoperatoria@hipotensión_en_la_operación shock_obstructivo@shock_obstructivo shock_cardiogenico@shock_cardiogénico cardiogenic_shock@shock_cardiogénico descompensacion_hemodinamica@inestabilidad estado_shock@shock shock_intraoperatorio@shock
+endometriosis | Endometriosis |
+hallazgo_autopsia | Hallazgo de la autopsia |
+reingreso_hospitalario | Reingreso | reingreso reingreso_30_dias@30_días reingreso_no_planificado@no_planificado readmision reingreso_30d@30_días reingreso_90_dias@90_días readmision_60d@60_días numero_reingresos@número reingreso_uci@UCI tiempo_hasta_readmision@tiempo tiempo_hasta_reingreso@tiempo
+alta_voluntaria | Alta voluntaria o abandono | abandono_tratamiento@abandono_del_tratamiento abandono_seguimiento@abandono_del_seguimiento
+fijacion_osea | Fijación o prótesis | fijacion_interna@interna fijacion_protesis@prótesis tipo_fijacion tipo_protesis@prótesis
+union_osea | Consolidación del hueso |
+ortesis | Ortesis o inmovilización | inmovilizacion@inmovilización
+fuerza_muscular | Fuerza muscular | debilidad_muscular@debilidad
+nutricion_artificial | Nutrición parenteral o por sonda | nutricion_parenteral@parenteral nutricion_parenteral_total@parenteral sonda_nasogastrica@sonda
+ulceracion | Ulceración del tumor |
+lactancia | Lactancia |
+desarrollo_psicomotor | Desarrollo psicomotor |
+anticonceptivos | Uso de anticonceptivos | uso_anticonceptivos_orales anticonceptivos_orales uso_anticonceptivo anticoncepcion anticoncepcion_oral@oral uso_anticonceptivos anticoncepcion_hormonal_oral@oral uso_barrera_anticonceptiva@barrera anticoncepcion_estroprogestagenica@hormonal anticoncepcion_hormonal@hormonal anticoncepcion_previa@previa tipo_anticonceptivo anticonceptivos_orales_previos@previos
+inicio_dieta | Dieta e inicio de la tolerancia oral | dieta inicio_tolerancia_oral inicio_dieta_oral tolerancia_oral ingesta_oral inicio_dieta_liquida@líquida dieta_postoperatoria tolerancia_dieta ingesta dieta_liquida_oral_dia_postoperatorio@líquida
+retorno_actividad | Vuelta al trabajo o a la vida diaria | retorno_laboral@trabajo actividad_diaria@vida_diaria actividades_vida_diaria@vida_diaria
+destino_alta | Adónde va el paciente al alta | destino_al_alta disposicion_al_alta destino_postoperatorio@posoperatorio
+traslado | Traslado de centro o planta | traslado_uci@UCI traslado_planta@planta traslado_sala@planta traslado_rehabilitacion@rehabilitación traslado_centro@otro_centro traslado_postoperatorio traslado_hospice@paliativos traslado_hospicio@paliativos traslado_a_sala@planta traslado_a_planta_general@planta traslado_uci_a_planta@planta traslado_general_ward@planta traslado_hospitalario@otro_centro traslado_servicio traslado_pacu
+monitorizacion_intraoperatoria | Vigilancia durante la operación | monitorizacion_neurofisiologica@neurofisiológica neuromonitorizacion@neurofisiológica neuromonitorizacion_intraoperatoria@neurofisiológica monitorizacion_nervio@neurofisiológica neuromonitorizacion_intermitente@neurofisiológica monitorizacion_neurologica_intraoperatoria@neurofisiológica
+premedicacion | Medicación previa a la infusión |
+metastasectomia | Extirpación de metástasis |
+exposicion_toxicos | Contacto con tóxicos fuera o dentro del trabajo | exposicion_carcinogenos exposicion_quimica@químicos exposicion_quimicos@químicos exposicion_toxinas exposicion_toxica exposicion_toxicos_quimicos@químicos exposicion_carcinogenos_ambientales exposicion_sustancias_toxicas exposicion_sustancias_nocivas
+preservacion_fertilidad | Fertilidad: deseo y preservación | deseo_fertilidad@deseo preservacion_ovarica@ovario deseo_preservar_fertilidad@deseo criopreservacion_espermatozoides@criopreservación criopreservacion_tejido_ovarico@criopreservación ovocitos_criopreservados@criopreservación embriones_criopreservados@criopreservación cirugia_preservadora_fertilidad@cirugía
+viaje_reciente | Viaje reciente |
+presion_intraocular | Presión intraocular |
+tiempo_hasta_diagnostico | Tiempo hasta el diagnóstico | retraso_diagnostico@retraso demora_diagnostica@retraso tiempo_hasta_diagnostico_definitivo retraso_diagnostico_dias[días]@retraso
+tiempo_hasta_respuesta | Tiempo hasta la respuesta |
+tiempo_hasta_quimioterapia | Tiempo hasta la quimioterapia | tiempo_inicio_quimioterapia
+ebv | Virus de Epstein-Barr (sangre o serología) |
+ganancia_peso | Aumento de peso | ganancia_peso_kg[kg] aumento_peso aumento_peso_kg[kg]
+cateter_venoso_central | Catéter venoso central |
+antecedentes_psicosociales | Situación familiar y social | antecedentes_sociales
+resultado_cosmetico | Resultado estético |
+presion_arteria_pulmonar | Presión en la arteria pulmonar |
+gvhd | Enfermedad de injerto contra huésped | gvhd_aguda@aguda gvhd_cronica@crónica
+gleason | Gleason (próstata) | gleason_score
+tuberculosis | Tuberculosis: contacto o enfermedad | contacto_tuberculosis@contacto exposicion_tuberculosis@contacto diagnostico_tuberculosis@enfermedad prueba_tuberculina@prueba prueba_tuberculosis@prueba pcr_tuberculosis@prueba quantiferon_tuberculosis@prueba tuberculina@prueba pruebas_tuberculosis@prueba tuberculosis_pulmonar@enfermedad tuberculosis_pulmonar_previa@previa diagnostico_tuberculosis_activa@enfermedad
+evaluacion_funcional_pulmonar | Pruebas respiratorias | prueba_funcional_respiratoria fev1@FEV1 fev1_pct@FEV1_% prueba_funcion_pulmonar funcion_pulmonar fvc@FVC fvc_pct@FVC_% espirometria dlco_pct@DLCO_% dlco@DLCO fev1_pct_predicho@FEV1_% fev1_predicho_pct@FEV1_% fvc_predicho_pct@FVC_% fvc_pct_predicho@FVC_% dlco_pct_predicho@DLCO_% dlco_predicho_pct@DLCO_% fev1_l@FEV1 fvc_l@FVC espirometria_fev1@FEV1
+capsula_tumoral | Cápsula del tumor |
+componente_sarcomatoso | Componente sarcomatoso |
+hhv8 | | carga_viral_hhv8@carga_viral
+raza | | etnicidad
+otras_metastasis | | metastasis_pleurales@pleura metastasis_medula_osea@médula_ósea
+tabaquismo | | cigarrillos_dia@cigarrillos_al_día
+pauta_rt | Pauta de radioterapia (sesiones por semana) | frecuencia_rt ciclos_radioterapia esquema_rt esquema_radioterapia
+terapia_antiviral | Antivirales (no VIH) | tratamiento_antiviral
+momento_cirugia | Momento de la operación respecto a otros tratamientos |
+manejo_expectante | Vigilancia sin tratar |
+afectacion_medula_osea | Médula ósea afectada |
+reconstruccion_vascular | Reconstrucción o anastomosis vascular | anastomosis_vascular anastomosis_arterial@arterial anastomosis_venosa@venosa vasos_anastomosis vasos_receptores
+dor | | duracion_respuesta duracion_respuesta_meses[meses]
+neoplasia_simultanea | Otro cáncer a la vez que el sarcoma | neoplasia_sincronica neoplasia_concurrente neoplasia_concomitante otra_neoplasia_al_diagnostico
+detalle_neoplasia_previa | Detalles del cáncer previo; cuál, en nivel | localizacion_neoplasia_previa@localización estadio_neoplasia_previa@estadio tiempo_desde_neoplasia_previa@tiempo estado_neoplasia_previa@estado tratamiento_previo_neoplasia@tratamiento intervalo_desde_neoplasia_previa@tiempo intervalo_neoplasia_previa@tiempo evolucion_neoplasia_previa@evolución
+tipo_centro | Tipo de hospital | tipo_centro_diagnostico@diagnóstico tipo_centro_tratamiento@tratamiento
+aumento_dosis | Cambio o aumento de la dosis | ajuste_dosis@ajuste dosis_escalada escalada_dosis aumento_de_dosis

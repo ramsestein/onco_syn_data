@@ -1,0 +1,220 @@
+{
+ "casos": 2000,
+ "con_resumen": 1966,
+ "datos": 136703,
+ "minimo": 0.048616343459909436,
+ "maximo": 0.17319298040277098,
+ "variables": {
+  "ihq": [
+   15956,
+   248,
+   1754
+  ],
+  "hallazgo_imagen": [
+   11127,
+   182,
+   1409
+  ],
+  "hallazgo_exploracion": [
+   5924,
+   104,
+   594
+  ],
+  "hallazgo_microscopico": [
+   5641,
+   72,
+   604
+  ],
+  "sintoma_debut": [
+   3441,
+   312,
+   749
+  ],
+  "tipo_cirugia": [
+   3433,
+   196,
+   625
+  ],
+  "histologia_definitiva": [
+   2819,
+   300,
+   1502
+  ],
+  "sexo": [
+   2569,
+   634,
+   1248
+  ],
+  "farmacos": [
+   2523,
+   99,
+   516
+  ],
+  "otra_analitica": [
+   2225,
+   23,
+   143
+  ],
+  "localizacion_principal": [
+   2084,
+   420,
+   1103
+  ],
+  "edad_diagnostico": [
+   1848,
+   383,
+   1110
+  ],
+  "localizacion_especifica": [
+   1797,
+   165,
+   355
+  ],
+  "tamano_radiologico_cm": [
+   1726,
+   53,
+   315
+  ],
+  "esquema": [
+   1697,
+   51,
+   340
+  ],
+  "antecedentes_medicos": [
+   1656,
+   55,
+   147
+  ],
+  "aspecto_macroscopico": [
+   1444,
+   11,
+   83
+  ],
+  "recibe_cirugia": [
+   1340,
+   148,
+   177
+  ],
+  "duracion_sintomas": [
+   1319,
+   111,
+   336
+  ],
+  "dosis_inicial": [
+   1313,
+   19,
+   366
+  ],
+  "sintoma": [
+   1248,
+   27,
+   99
+  ],
+  "tipo_microscopico": [
+   1232,
+   26,
+   105
+  ],
+  "lateralidad": [
+   1093,
+   222,
+   516
+  ],
+  "respuesta_evaluacion": [
+   1058,
+   37,
+   184
+  ],
+  "tamano_cm": [
+   1026,
+   16,
+   197
+  ],
+  "ciclos_administrados": [
+   1024,
+   31,
+   199
+  ],
+  "recibe_quimioterapia": [
+   968,
+   60,
+   79
+  ],
+  "complicaciones_cirugia": [
+   961,
+   64,
+   124
+  ],
+  "edad_otro_momento": [
+   956,
+   155,
+   470
+  ],
+  "metastasis_sincronicas": [
+   907,
+   69,
+   103
+  ],
+  "hallazgo_quirurgico": [
+   887,
+   2,
+   83
+  ],
+  "recibe_radioterapia": [
+   859,
+   52,
+   65
+  ],
+  "histologia_inicial": [
+   846,
+   66,
+   287
+  ],
+  "margenes": [
+   819,
+   38,
+   113
+  ],
+  "contexto_quimioterapia": [
+   806,
+   83,
+   245
+  ],
+  "tipo_toxicidad": [
+   790,
+   25,
+   63
+  ],
+  "tamano_patologico_cm": [
+   758,
+   10,
+   120
+  ],
+  "ki67_pct": [
+   710,
+   14,
+   79
+  ],
+  "duracion_tratamiento": [
+   698,
+   29,
+   182
+  ],
+  "metastasis_distancia": [
+   682,
+   91,
+   132
+  ]
+ },
+ "relaciones": {
+  "articulos": 3862,
+  "con_correlacion": 50,
+  "correlaciones": 146,
+  "con_hr": 1023
+ },
+ "variables_finales": {
+  "diccionario": 235,
+  "desenlace": 10,
+  "nueva": 219
+ }
+}

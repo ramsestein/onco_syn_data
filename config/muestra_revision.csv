@@ -1,0 +1,81 @@
+tanda,pmcid,pmid,anio,diseno,grupo_tumoral,epoca,base,n_tablas,titulo
+1,PMC13678898,42458346,2026,estudios,spb,desde_2021,comercial,3,Definitive carbon ion radiotherapy for thoracic bone and soft tissue sarcoma
+1,PMC9745822,31939567,2019,estudios,oseo,2016_2020,comercial,3,"Lung metastases at the initial diagnosis of high-grade osteosarcoma: prevalence, risk factors and prognostic factors. A large population-based cohort study"
+1,PMC4518869,26219853,2015,estudios,mamario,hasta_2015,comercial,3,Primitive sarcoma of the breast: new insight on the proper surgical management
+1,PMC11347196,38688662,2024,estudios,uterino,desde_2021,no_comercial,3,Pegylated liposomal doxorubicin combined with trabectedin as a treatment option in uterine sarcomas: a single-institution retrospective analysis
+1,PMC7766999,33348683,2020,estudios,rabdomiosarcoma,2016_2020,comercial,6,Pediatric Rhabdomyosarcomas: Three-Dimensional Radiological Assessments after Induction Chemotherapy Predict Survival Better than One-Dimensional and Two-Dimensional Measurements
+1,PMC3266214,22078023,2011,estudios,kaposi,hasta_2015,comercial,2,Classic Kaposi's sarcoma in morocco: clinico -epidemiological study at the national institute of oncology
+1,PMC8983195,35392046,2022,estudios,ewing,desde_2021,comercial,4,Development and Validation of a Novel Clinical Prediction Model to Predict the Risk of Lung Metastasis from Ewing Sarcoma for Medical Human-Computer Interface
+1,PMC7003348,32024476,2020,estudios,gist,2016_2020,comercial,2,Clinical value of next generation sequencing of plasma cell-free DNA in gastrointestinal stromal tumors
+1,PMC3510175,23209738,2012,estudios,spb,hasta_2015,comercial,3,High Quality Genomic Copy Number Data from Archival Formalin-Fixed Paraffin-Embedded Leiomyosarcoma: Optimisation of Universal Linkage System Labelling
+1,PMC8881260,34860309,2021,estudios,spb,desde_2021,comercial,3,Targeting abundant survivin expression in liposarcoma: subtype dependent therapy responses to YM155 treatment
+1,PMC6438008,30922351,2019,estudios,spb,2016_2020,comercial,3,Prognostic factors of patients with extremity myxoid liposarcomas after surgery
+1,PMC3975708,24607200,2014,estudios,oseo,hasta_2015,comercial,3,Treatment and outcome of malignant bone tumors of the proximal humerus: biological versus endoprosthetic reconstruction
+1,PMC12381681,40881568,2025,casos,spb,desde_2021,comercial,0,Renal Leiomyosarcoma With Regional Lymph Node Metastasis and Biopsy Tract Seeding: A Case Report
+1,PMC5470259,28610630,2017,casos,oseo,2016_2020,comercial,0,Osteosarcoma of the lower limb metastasized to the septum and right side of the heart: a case report
+1,PMC3420247,22534285,2012,casos,mamario,hasta_2015,comercial,0,Coexistence of benign phyllodes tumor and invasive ductal carcinoma in distinct breasts: case report
+1,PMC9803412,36596037,2022,casos,uterino,desde_2021,comercial,0,Manifestation of an undifferentiated uterine sarcoma in a 51 years old patient and its prognosis: A case report
+1,PMC5038840,27703644,2016,casos,rabdomiosarcoma,2016_2020,no_comercial,0,Rhabdomyosarcoma of Cervix: A Case Report
+1,PMC3735554,23936513,2013,casos,kaposi,hasta_2015,comercial,1,Mesenchymal-to-Endothelial Transition in Kaposi Sarcoma: A Histogenetic Hypothesis Based on a Case Series and Literature Review
+1,PMC12675885,41335166,2025,casos,ewing,desde_2021,comercial,1,Pazopanib as maintenance therapy in pediatric ewing sarcoma: a case series of six patients
+1,PMC5536401,28553740,2017,casos,gist,2016_2020,no_comercial,0,Extragastrointestinal stromal tumor of the abdominal subcutaneous tissue: Report of a very rare case at an unusual site
+2,PMC11460639,39383396,2024,estudios,mamario,desde_2021,comercial,2,Postoperative surgical margin results of the phyllodes tumors from a tertiary hospital
+2,PMC6292121,30541504,2018,estudios,uterino,2016_2020,comercial,3,Management of uterine sarcomas and prognostic indicators: real world data from a single-institution
+2,PMC4689588,26719831,2015,estudios,rabdomiosarcoma,hasta_2015,comercial,1,Radiotherapy is Important for Local Control at Primary and Metastatic Sites in Pediatric Rhabdomyosarcoma
+2,PMC13660985,42842712,2026,estudios,kaposi,desde_2021,comercial,2,KSHV K15 genetic heterogeneity is associated with Kaposi sarcoma aggressiveness through modulation of the host inflammatory microenvironment
+2,PMC6662666,31358784,2019,estudios,ewing,2016_2020,comercial,6,Easy-to-use clinical tool for survival estimation in Ewing sarcoma at diagnosis and after surgery
+2,PMC3827940,24159917,2013,estudios,gist,hasta_2015,comercial,3,Gastrointestinal stromal tumors: a case-only analysis of single nucleotide polymorphisms and somatic mutations
+2,PMC9939116,36073670,2022,estudios,spb,desde_2021,comercial,2,Prognostic nomogram in patients with epithelioid sarcoma: A SEER‐based study
+2,PMC6180490,30305054,2018,estudios,spb,2016_2020,comercial,5,Prognostic and predictive factors for angiosarcoma patients receiving paclitaxel once weekly plus or minus bevacizumab: an ancillary study derived from a randomized clinical trial
+2,PMC2583339,19043564,2008,estudios,spb,hasta_2015,comercial,3,Phase II Study of Temozolomide and Thalidomide in Patients with Unresectable or Metastatic Leiomyosarcoma
+2,PMC10401477,37546405,2023,estudios,oseo,desde_2021,comercial,3,Comprehensive genomic analysis of primary bone sarcomas reveals different genetic patterns compared with soft tissue sarcomas
+2,PMC5911599,29479819,2018,estudios,mamario,2016_2020,comercial,3,Prognostic factors in breast phyllodes tumors: a nomogram based on a retrospective cohort study of 404 patients
+2,PMC3894427,23959089,2013,estudios,uterino,hasta_2015,comercial,5,Clinicopathological and molecular markers associated with prognosis and treatment effectiveness of endometrial stromal sarcoma: a retrospective study in China
+2,PMC9821763,36614297,2023,estudios,rabdomiosarcoma,desde_2021,comercial,6,Platinum-Based Regimens Are Active in Advanced Pediatric-Type Rhabdomyosarcoma in Adults and Depending on HMGB1 Expression
+2,PMC6230225,30455728,2018,estudios,kaposi,2016_2020,comercial,3,Endemic Kaposi sarcoma in HIV-negative children and adolescents: an evaluation of overlapping and distinct clinical features in comparison with HIV-related disease
+2,PMC3937980,24425828,2014,estudios,ewing,hasta_2015,no_comercial,5,"Is fluoride a risk factor for bone cancer? Small area analysis of osteosarcoma and Ewing sarcoma diagnosed among 0–49-year-olds in Great Britain, 1980–2005"
+2,PMC10804026,36198483,2022,estudios,gist,desde_2021,comercial,2,Preferential MGMT hypermethylation in SDH-deficient wild-type GIST
+2,PMC7981312,32918676,2020,estudios,spb,2016_2020,comercial,4,Surgical treatment of primary pulmonary artery sarcoma
+2,PMC4320838,25613038,2015,estudios,spb,hasta_2015,comercial,2,"Prognostic and predictive role of CXCR4, IGF-1R and Ezrin expression in localized synovial sarcoma: is chemotaxis important to tumor response?"
+2,PMC13605930,42782884,2026,estudios,spb,desde_2021,comercial,2,Higher Negative Margin Rates with Intraoperative Ultrasound-Guided Excision for Myxofibrosarcoma: A Single-Center Cohort Study with External Comparisons
+2,PMC5122164,27881153,2016,estudios,oseo,2016_2020,comercial,2,Verification of TREX1 as a promising indicator of judging the prognosis of osteosarcoma
+2,PMC4640151,26604790,2015,estudios,mamario,hasta_2015,no_comercial,3,Management experiences of primary angiosarcoma of breast: a retrospective study from single institute in the People’s Republic of China
+2,PMC7914585,33557274,2021,estudios,uterino,desde_2021,comercial,4,Genomic and Epigenomic Profile of Uterine Smooth Muscle Tumors of Uncertain Malignant Potential (STUMPs) Revealed Similarities and Differences with Leiomyomas and Leiomyosarcomas
+2,PMC6797586,31456361,2019,estudios,rabdomiosarcoma,2016_2020,comercial,4,Refinement of risk stratification for childhood rhabdomyosarcoma using FOXO1 fusion status in addition to established clinical outcome predictors: A report from the Children's Oncology Group
+2,PMC3874302,24396347,2013,estudios,kaposi,hasta_2015,comercial,3,"Children with Kaposi Sarcoma in Two Southern African Hospitals: Clinical Presentation, Management, and Outcome"
+2,PMC8345188,34359637,2021,estudios,ewing,desde_2021,comercial,1,Identification of an RNA-Binding-Protein-Based Prognostic Model for Ewing Sarcoma
+2,PMC6399846,30867899,2019,estudios,gist,2016_2020,comercial,3,Genomic aberrations in cell cycle genes predict progression of KIT-mutant gastrointestinal stromal tumors (GISTs)
+2,PMC3637638,23594799,2013,estudios,spb,hasta_2015,comercial,4,"Bone metastases in soft tissue sarcoma: a survey of natural history, prognostic value and treatment options"
+2,PMC11403124,39279240,2024,estudios,spb,desde_2021,comercial,4,The impact of margins and re‐resection in pediatric synovial sarcoma
+2,PMC6105245,30128716,2018,estudios,spb,2016_2020,comercial,2,Poor treatment outcomes with palliative gemcitabine and docetaxel chemotherapy in advanced and metastatic synovial sarcoma
+2,PMC4304379,25421877,2014,estudios,oseo,hasta_2015,no_comercial,4,"EURAMOS-1, an international randomised study for osteosarcoma: results from pre-randomisation treatment"
+2,PMC8947023,35325009,2022,estudios,mamario,desde_2021,comercial,3,Logistic regression analysis of ultrasound findings in predicting the malignant and benign phyllodes tumor of breast
+2,PMC6739916,31514752,2019,estudios,uterino,2016_2020,comercial,5,Utility of diffusion-weighted and contrast-enhanced magnetic resonance imaging in diagnosing and differentiating between high- and low-grade uterine endometrial stromal sarcoma
+2,PMC3854857,24350186,2013,estudios,rabdomiosarcoma,hasta_2015,comercial,3,Early Life Factors and Risk of Childhood Rhabdomyosarcoma
+2,PMC7845968,33465147,2021,estudios,kaposi,desde_2021,comercial,3,Intra-host changes in Kaposi sarcoma-associated herpesvirus genomes in Ugandan adults with Kaposi sarcoma
+2,PMC6373276,30578430,2018,estudios,ewing,2016_2020,comercial,2,Treatment and survival of osteosarcoma and Ewing sarcoma of the skull: a SEER database analysis
+2,PMC3975725,24597959,2014,estudios,gist,hasta_2015,comercial,3,Primary localized rectal/pararectal gastrointestinal stromal tumors: results of surgical and multimodal therapy from the French Sarcoma group
+2,PMC8792445,35096956,2021,estudios,spb,desde_2021,comercial,4,Clinical Significance and Risk Factors of Local Recurrence in Synovial Sarcoma: A Retrospective Analysis of 171 Cases
+2,PMC5859867,29693010,2018,estudios,spb,2016_2020,comercial,2,CT and MRI Findings of Soft Tissue Adult Fibrosarcoma in Extremities
+2,PMC3603195,23533428,2013,casos,spb,hasta_2015,comercial,2,Lung Metastasis from Perineal Leiomyosarcoma: A Case Report and a Review of the Japanese Literature
+2,PMC9263610,35813354,2022,casos,spb,desde_2021,no_comercial,0,Rare epithelioid hemangioendothelioma in the brachiocephalic vein for long-term survival after surgery: A case report
+2,PMC5342989,28276003,2017,casos,spb,2016_2020,comercial,2,A case of primary gastric undifferentiated high-grade pleomorphic sarcoma diagnosed with chief complaint of fever: a case report and literature review
+2,PMC2954972,20860830,2010,casos,oseo,hasta_2015,comercial,2,A case of recurrent giant cell tumor of bone with malignant transformation and benign pulmonary metastases
+2,PMC12040056,40295258,2025,casos,mamario,desde_2021,comercial,0,Breast imaging findings in dermatofibrosarcoma protuberans: Case report and literature review
+2,PMC5789122,29380091,2018,casos,uterino,2016_2020,comercial,0,The gastric carcinosarcoma with severe venous invasion: a case report
+2,PMC3637334,23561643,2013,casos,rabdomiosarcoma,hasta_2015,comercial,0,Embryonic paratesticular rhabdomyosarcoma: a case report
+2,PMC13524308,42667037,2026,casos,kaposi,desde_2021,comercial,0,Concurrent Kaposi Sarcoma and B-cell Lymphoma in an HIV-Negative Patient: A Case Report
+2,PMC5779770,29505001,2018,casos,ewing,2016_2020,no_comercial,0,Acute lymphoblastic leukemia arising after treatment of Ewing sarcoma was misdiagnosed as bone marrow metastasis of Ewing sarcoma: A case report
+2,PMC4605922,26943426,2015,casos,gist,hasta_2015,comercial,1,A rare combination of pheochromocytoma and gastrointestinal stromal tumour in a patient with neurofibromatosis 1 syndrome—a case report
+2,PMC12495396,41049224,2025,casos,spb,desde_2021,comercial,1,Misdiagnosed Histiocytic Sarcoma: A Case Report
+2,PMC6106902,30134855,2018,casos,spb,2016_2020,comercial,1,A primary undifferentiated pleomorphic sarcoma of the lumbosacral region harboring a LMNA-NTRK1 gene fusion with durable clinical response to crizotinib: a case report
+2,PMC3117822,21569511,2011,casos,spb,hasta_2015,comercial,2,Acute liver toxicity with ifosfamide in the treatment of sarcoma: a case report
+2,PMC11646689,39675926,2024,casos,oseo,desde_2021,comercial,4,Demographic and Treatment Analysis of Periosteal Osteosarcoma
+2,PMC7297852,31927711,2020,casos,mamario,2016_2020,comercial,0,Postoperative radiotherapy-induced leiomyosarcoma in breast cancer: a case report and literature review
+2,PMC3141764,21663687,2011,casos,uterino,hasta_2015,comercial,1,Cervical Mullerian Adenosarcoma with heterologous sarcomatous overgrowth: a fourth case and review of literature
+2,PMC9427127,36060346,2022,casos,rabdomiosarcoma,desde_2021,comercial,0,A Rare Occurrence of Relapse Malignant Vascular Mesenchymal Tumors (Rhabdomyosarcoma)
+2,PMC6968788,31967210,2020,casos,kaposi,2016_2020,no_comercial,0,Kaposi’s sarcoma in a HIV-positive patient: an exuberant and widespread case report in the Amazon
+2,PMC4307901,25608963,2015,casos,ewing,hasta_2015,comercial,0,Ewing sarcoma of the liver with multilocular cystic mass formation: a case report
+2,PMC9857363,36701730,2023,casos,gist,desde_2021,comercial,0,Synchronous cutaneous malignant peripheral nerve sheath tumor and jejunal gastrointestinal stromal tumor and submucosal angiomyolipoma in type 1 neurofibromatosis: A case report and literature review
+2,PMC6744783,31528413,2019,casos,spb,2016_2020,no_comercial,1,Giant intracranial congenital hemangiopericytoma/solitary fibrous tumor: A case report and literature review
+2,PMC2913916,20615265,2010,casos,spb,hasta_2015,comercial,0,Primary undifferentiated embryonal sarcoma of the liver mistaken for hydatid disease

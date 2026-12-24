@@ -1,0 +1,10 @@
+{
+ "_nota": "Ecuaciones literales de InformeMeSHsarcomas.docx. Sin límite de fecha ni de idioma.",
+ "enfermedad": "(\"Sarcoma\"[mh] OR \"Soft Tissue Neoplasms\"[mh] OR \"Leiomyosarcoma\"[mh] OR \"Liposarcoma\"[mh] OR \"Sarcoma, Synovial\"[mh] OR \"Hemangiosarcoma\"[mh] OR \"Neurofibrosarcoma\"[mh] OR \"Solitary Fibrous Tumors\"[mh] OR \"Histiocytoma, Malignant Fibrous\"[mh] OR \"Sarcoma, Clear Cell\"[mh] OR \"Sarcoma, Alveolar Soft Part\"[mh] OR \"Sarcoma, Endometrial Stromal\"[mh] OR \"Endometrial Stromal Tumors\"[mh] OR sarcoma*[tiab] OR leiomyosarcoma*[tiab] OR liposarcoma*[tiab] OR angiosarcoma*[tiab] OR fibrosarcoma*[tiab] OR myxofibrosarcoma*[tiab] OR rhabdomyosarcoma*[tiab] OR \"malignant peripheral nerve sheath tumor*\"[tiab] OR \"malignant peripheral nerve sheath tumour*\"[tiab] OR MPNST[tiab] OR \"solitary fibrous tumor*\"[tiab] OR \"solitary fibrous tumour*\"[tiab] OR hemangiopericytoma*[tiab] OR haemangiopericytoma*[tiab] OR \"malignant fibrous histiocytoma*\"[tiab] OR dermatofibrosarcoma*[tiab] OR \"hemangioendothelioma\"[tiab] OR \"haemangioendothelioma\"[tiab])",
+ "acceso_abierto": "\"pubmed pmc open access\"[filter]",
+ "disenos": {
+  "casos": "(\"Case Reports\"[pt] OR \"case report*\"[tiab] OR \"case series\"[tiab] OR \"case study\"[tiab] OR \"case studies\"[tiab] OR \"case presentation*\"[tiab] OR \"report of a case\"[tiab])",
+  "observacionales": "(\"Cohort Studies\"[mh] OR \"Retrospective Studies\"[mh] OR \"Prospective Studies\"[mh] OR \"Registries\"[mh] OR \"Observational Study\"[pt] OR cohort*[tiab] OR retrospectiv*[tiab] OR prospectiv*[tiab] OR registr*[tiab] OR observational[tiab] OR \"real world\"[tiab] OR \"real-world\"[tiab] OR \"case series\"[tiab])",
+  "ensayos": "(\"Clinical Trial\"[pt] OR \"Randomized Controlled Trial\"[pt] OR trial*[tiab] OR \"phase I\"[tiab] OR \"phase II\"[tiab] OR \"phase III\"[tiab])"
+ }
+}
