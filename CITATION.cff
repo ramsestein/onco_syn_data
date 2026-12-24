@@ -4,6 +4,7 @@ title: "onco_syn_data: a synthetic sarcoma dataset built from open-access litera
 type: software
 authors:
   - alias: ramsestein
+doi: 10.5281/zenodo.25591180
 repository-code: "https://github.com/ramsestein/onco_syn_data"
 license: MIT
 version: 1.0.0

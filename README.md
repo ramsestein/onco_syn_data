@@ -181,7 +181,7 @@ The `.env` file holds `DEEPSEEK_API_KEY=...` and is excluded from version contro
 
 ## Data availability, ethics and licenses
 
-**The dataset and the source articles are not included in this repository**, and the dataset has not yet been deposited publicly. The repository provides the code, the source list and the aggregate results.
+**The dataset and a frozen copy of the code (version 1) are deposited in Zenodo:** [10.5281/zenodo.25591180](https://doi.org/10.5281/zenodo.25591180). This repository holds the code under development, the source list and the aggregate results. It does not include the dataset or the full text of the source articles.
 
 No new patient data were collected. All rows derive from open-access articles with a recognizable ethics statement. For published cases, the center was removed and dates were reduced to the year.
 
@@ -190,7 +190,7 @@ No new patient data were collected. All rows derive from open-access articles wi
 
 ## Citation
 
-Please cite this repository using [CITATION.cff](CITATION.cff), together with the source articles relevant to your work. A manuscript is in preparation.
+Please cite the Zenodo record ([10.5281/zenodo.25591180](https://doi.org/10.5281/zenodo.25591180)), together with the source articles relevant to your work. Citation metadata are in [CITATION.cff](CITATION.cff). A manuscript is in preparation.
 
 ## References
 
